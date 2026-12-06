@@ -27,8 +27,22 @@ Each candidate call runs in its own process with a 20 s wall limit and a 2 GiB m
 | meet_in_the_middle (reference) | PASSED COMPLETED TESTS (181/181); rising local exponent in n; flat in bit length |
 
 ## The trap construction, and its exact scope
+This is a variant of a classical construction, not a new one (see Prior work). Jeroslow (1974) showed that 2x1 + … + 2xn = n with n odd has no 0/1 solution, by parity, yet defeats branch-and-bound. Our items have the same "big multiple plus small remainder" shape as the decomposable knapsack problems of Krishnamoorthy and Pataki, which generalize Jeroslow's instance. What we add is only the adaptation: choosing the multiplier so that the parity is hidden from gcd, cardinality and modular checks, and using it against the specific modular and envelope deciders listed above.
+
 Items alternate 2P+1 and 4P+1, target t = P·B + n/2 with B odd and P > n. Every subset sum equals P·(even number) + (number of items chosen). So hitting t would force exactly n/2 items and then an even number equal to the odd B, which is impossible. Yet when P is a multiple of every modulus an algorithm checks, the target passes range, gcd, cardinality and every modular test, and (KH7) even lies inside the exact min/max envelope for its cardinality and joint residue.
 **Proven claim:** for any fixed finite set of moduli, these global necessary conditions can all hold on a NO instance, for all sufficiently large even n. **Not claimed:** that every algorithm using them fails. Branching, further exact deductions or adaptive arithmetic (for example, noticing the "P·even + count" structure) can solve this family easily. The open question is whether such hidden structure can be found efficiently on general hard random instances.
+
+## Prior work
+The ideas here are classical; this repo packages and tests them.
+- **Parity trap:** R. G. Jeroslow, "Trivial integer programs unsolvable by branch-and-bound", *Mathematical Programming* 6 (1974). doi:10.1007/BF01580225
+- **Decomposable knapsacks** (coefficients = big multiple + small remainder, generalizing Jeroslow, Chvátal, Todd, Avis, Aardal–Lenstra): B. Krishnamoorthy, G. Pataki, "Column basis reduction and decomposable knapsack problems", *Discrete Optimization* (2009). arXiv:0807.1317. They also show such instances become easy with the right branching direction, which matches our scope note.
+- **Hard knapsacks for branch-and-bound + DP + divisibility:** V. Chvátal, "Hard knapsack problems", *Operations Research* 28(6):1402–1411 (1980). doi:10.1287/opre.28.6.1402. Extended by S. Jukna, G. Schnitger, "Yet harder knapsack problems".
+- **Algebraic proof-system lower bounds for knapsack:** D. Grigoriev, "Complexity of Positivstellensatz proofs for the knapsack", *Computational Complexity* 10(2):139–154 (2001). doi:10.1007/s00037-001-8192-0
+- **Hard instance generators:** D. Pisinger, "Where are the hard knapsack problems?", *Computers & Operations Research* 32 (2005) 2271–2284.
+- **Exact and representation algorithms used here:** Horowitz–Sahni (1974) meet-in-the-middle; Schroeppel–Shamir (1981); Howgrave-Graham–Joux (2010) and Becker–Coron–Joux (2011) representation technique (rep.py is a simplified two-level version).
+- **Catalogue of claimed P vs NP resolutions:** G. J. Woeginger, "The P-versus-NP page" (maintained until 2016).
+
+What appears new, as far as we found, is only the package: an open harness that runs claimed subset-sum deciders against certified and proof-backed killer families, with reproducible, honestly labelled records.
 
 ## Caveats
 - Growth labels are descriptive; finite data does not determine complexity (KH1, KH2).

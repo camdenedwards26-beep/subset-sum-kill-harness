@@ -9,7 +9,7 @@ Attempted 51, completed 51 (correct 48, incorrect 3), stopped by limits 0, error
 Instance: a = [422, 1177, 3568, 3120, 3815, 1408, 941, 4007, 592, 2641, 3820, 2104], t = 13776.
 Certified truth: NO (exact reference solver: no subset exists).
 
-**Proof-backed killer family** (KH4, from ChatGPT): `cardinality_mod_trap` (items 2P+1 / 4P+1, t = P·B + n/2, B odd). Provably NO; the candidate answers YES at n = 4 to 40 (preprocessing catches n = 2).
+**Proof-backed killer family** (KH4, from ChatGPT): `cardinality_mod_trap` (items 2P+1 / 4P+1, t = P·B + n/2, B odd). Provably NO; the candidate answers YES at n = 4 to 40 (preprocessing catches n = 2). This family is a Jeroslow-style (1974) decomposable-knapsack construction (Krishnamoorthy–Pataki); see README, Prior work.
 
 **Growth evidence** (average self-reported work on completed runs; descriptive only):
 - `hard_planted` (x = n): 12: 2562, 16: 4472, 20: 6910, 24: 9876, 28: 13370, 32: 17392, 36: 21942, 40: 27020 (steps). FLAT LOCAL EXPONENT about 1.0 on the tested range (descriptive; finite data does not determine complexity).
