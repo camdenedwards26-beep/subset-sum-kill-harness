@@ -1,0 +1,190 @@
+{
+ "ledger_version": 6,
+ "updated": "2026-12-06",
+ "status_meanings": {
+  "verified": "check passes when run; anyone can re-run it",
+  "reported": "measured once in the stated environment; raw data attached; not yet re-run by a second party",
+  "hypothesis": "expected from literature or reasoning; no run supports it yet",
+  "refuted": "a check or counterexample shows it is false"
+ },
+ "claims": [
+  {
+   "id": "C1",
+   "status": "verified",
+   "author": "Claude",
+   "statement": "The six n=48 cases left unknown by the old integrated solver are: 8 yes, 9 no, 10 yes, 11 no, 24 yes, 25 no.",
+   "check": "python check_claims.py C1 --full",
+   "evidence": "instances/historical30_settled.json",
+   "reviewer": "ChatGPT round 4: CONFIRMED"
+  },
+  {
+   "id": "C2",
+   "status": "verified",
+   "author": "Claude",
+   "statement": "prepass.py is sound: no false NO, no bad YES, residual equivalent to original, witnesses lift.",
+   "check": "python check_claims.py C2",
+   "evidence": "60,000-trial run in original session; 8,000 in quick check",
+   "reviewer": "ChatGPT round 4: CONFIRMED"
+  },
+  {
+   "id": "C3",
+   "status": "verified",
+   "author": "Claude",
+   "statement": "On hard random instances (density 1, target near S/2) prepass decides nothing and removes no items.",
+   "check": "python check_claims.py C3",
+   "evidence": "phase_map_raw.json (4,800 instances, n=24..128)",
+   "reviewer": "ChatGPT round 4: CONFIRMED"
+  },
+  {
+   "id": "C4",
+   "status": "verified",
+   "author": "Claude",
+   "statement": "rep_search found every planted weight-24 solution at n=48, density 1, in 10 tries, with no false YES (correctness). Timing is reported separately: median 0.07 s (Claude, 2 cores), 0.33 s (ChatGPT sandbox).",
+   "check": "python check_claims.py C4",
+   "evidence": "rep_scale_n48.json",
+   "reviewer": "ChatGPT round 4: CONFIRMED"
+  },
+  {
+   "id": "C5",
+   "status": "reported",
+   "author": "Claude",
+   "statement": "At n=64, density 1, rep_search found 4/4 planted solutions in 34-113 s using ~2.1 GB on a 2-core VM.",
+   "check": "python check_claims.py C5 --full",
+   "evidence": "rep_scale_n64.json",
+   "note": "ChatGPT round 3: the --full check uses 2 fresh n=64 instances, not the original 4; it tests the same claim on new data."
+  },
+  {
+   "id": "C6",
+   "status": "verified",
+   "author": "Claude",
+   "statement": "github.com/FibonacciAi/pnp-lean is not a proof: PNP/Certificate/Polynomial.lean declares `axiom polynomial_certificate_exists` (line ~150) and contains `sorry` (line ~139).",
+   "check": "git clone the repo; grep -n 'axiom\\|sorry' PNP/Certificate/Polynomial.lean",
+   "evidence": "source read 2026-12-06",
+   "reviewer": "ChatGPT round 1: CONFIRMED"
+  },
+  {
+   "id": "H1",
+   "status": "hypothesis",
+   "author": "Claude",
+   "statement": "A DEEPER representation tree (depth 3+, compiled, streamed) can solve random density-1 instances at n=96-128. The current two-level design cannot: its base lists are C(n/2, n/8) entries: 94M at n=72, 848M at n=80, 7e10 at n=96, 4.9e14 at n=128 (about 11.7 PB at 24 bytes).",
+   "check": "not yet available",
+   "evidence": "Howgrave-Graham-Joux 2010 (~2^0.337n), Becker-Coron-Joux 2011 (~2^0.291n)",
+   "reviewer": "ChatGPT round 4: list sizes computed and confirmed; two-level rep_search rejects balanced n=72-128 under default caps."
+  },
+  {
+   "id": "C7",
+   "status": "verified",
+   "author": "Claude",
+   "statement": "ss.py is exact for positive integers of ANY size: it agrees with brute force / MITM on random and structured instances (duplicates, multiples, powers of two, 64-256-bit values) and on hard n=48 cases 8, 9, 24, 25. Before the round-2 fix it was only exact when every quarter's subset sums stay below 2^64.",
+   "check": "python check_claims.py C7",
+   "evidence": "test_ss.py run 2026-12-06",
+   "reviewer": "ChatGPT round 4: CONFIRMED"
+  },
+  {
+   "id": "C8",
+   "status": "reported",
+   "author": "Claude",
+   "statement": "ss.py settled the five n=56 cases the pipeline left UNKNOWN (generator seed 20261206, cases 4, 7, 9, 10, 11): 4 and 7 yes, 9, 10, 11 no; each in 24-44 s with 0.6 GB peak. Not affected by G3: all values < 2^56, so no quarter sum reaches 2^64.",
+   "check": "python check_claims.py C8 --full   (about 3-4 min; may exceed a 120 s sandbox limit)",
+   "evidence": "raw/settle56.json"
+  },
+  {
+   "id": "C9",
+   "status": "reported",
+   "author": "Claude",
+   "statement": "solve.py decides all 30 historical cases correctly with no UNKNOWN (max 4.2 s). Separately reported, not re-run by the check: a random n=60 central target proved NO in 198 s (raw/bench_v2.json).",
+   "check": "python check_claims.py C9 --full",
+   "evidence": "raw/bench_v2.json",
+   "reviewer": "ChatGPT round 4: CONFIRMED"
+  },
+  {
+   "id": "H2",
+   "status": "hypothesis",
+   "author": "Claude",
+   "statement": "No method in THIS project certifies NO on hard random instances in less than about 2^(n/2) time. This is an observation about our methods, not a lower bound on all algorithms.",
+   "check": "open",
+   "evidence": "C3, C7"
+  },
+  {
+   "id": "G1",
+   "status": "fixed",
+   "author": "ChatGPT (round 1)",
+   "statement": "verify() accepted a negative index: verify([1], 1, [-1]) was True. Fixed: indices must be distinct ints with 0 <= i < len(a).",
+   "check": "python check_claims.py G1",
+   "reviewer": "ChatGPT round 3: FIX CONFIRMED"
+  },
+  {
+   "id": "G2",
+   "status": "fixed",
+   "author": "ChatGPT (round 1)",
+   "statement": "ss_mod's memory was not bounded: when every residue collides (all values multiples of M), one bucket held 2^(n/2) pairs. Fixed: random prime modulus plus hard chunking, at most `cap` pairs per chunk (cap >= 2^ceil(n/4)), on every input. Time can still be 2^(n/2) plus candidate checks.",
+   "check": "python check_claims.py G2",
+   "reviewer": "ChatGPT round 3: FIX CONFIRMED"
+  },
+  {
+   "id": "G3",
+   "status": "fixed",
+   "author": "ChatGPT (round 2)",
+   "statement": "Critical: ss_mod gave a false NO when sums passed 2^64, because residues came from wrapped uint64 sums. Example: a=[2^64]*4, t=2^64. Fixed: exact residues per item (ChatGPT's G6 patch) plus an assert M < 2^61. Past results unaffected: every earlier instance had quarter sums below 2^64.",
+   "check": "python check_claims.py G3",
+   "reviewer": "ChatGPT round 3: FIX CONFIRMED"
+  },
+  {
+   "id": "G4",
+   "status": "fixed",
+   "author": "ChatGPT (round 2)",
+   "statement": "ss_mod rebuilt one side's pair list for every chunk of the other side, Q^2+Q^3 pairs on values 2M. Fixed: a side that fits in cap is built once; if both sides overflow, ss_mod switches to ss_heap (classical deterministic Schroeppel-Shamir, exact integers, O(2^(n/2) log) time, O(2^(n/4)) memory).",
+   "check": "python check_claims.py G4",
+   "reviewer": "ChatGPT round 3: FIX CONFIRMED"
+  },
+  {
+   "id": "G5",
+   "status": "fixed",
+   "author": "ChatGPT (round 2)",
+   "statement": "solve.py gave a false NO on a=[2^64]*45+[2^64+1], t=19*2^64 (cause: G3). Now returns YES with a verified witness.",
+   "check": "python check_claims.py G3 (covers this case)",
+   "reviewer": "ChatGPT round 3: FIX CONFIRMED"
+  },
+  {
+   "id": "G6",
+   "status": "verified",
+   "author": "ChatGPT (round 2)",
+   "statement": "Proposed fix for G3: compute residues exactly from each item, independent of the wrapped fingerprint. Adopted. ChatGPT's round2_adversarial.py tests() (1,060 comparisons) and round2_residue_fix.py (300 high-precision cases) pass on the fixed code.",
+   "check": "python round2_residue_fix.py (with the monkeypatch line now unnecessary)",
+   "reviewer": "ChatGPT round 3: FIX CONFIRMED"
+  },
+  {
+   "id": "G7",
+   "status": "fixed",
+   "author": "ChatGPT (round 3)",
+   "statement": "rep_search's max_base did not bound memory: base lists of 28 gave a 614,656-pair final join. Fixed: join sizes are counted before allocation; a level-1 join above join_cap (default 4*max_base) skips that try (result can be UNKNOWN, never wrong), and the final join is streamed in chunks of at most join_cap pairs.",
+   "check": "python check_claims.py G7",
+   "reviewer": "ChatGPT round 4: FIX CONFIRMED (400 calls, 1,344 joins, 0 cap violations)"
+  },
+  {
+   "id": "G8",
+   "status": "fixed",
+   "author": "ChatGPT (round 3)",
+   "statement": "ss_mod could spend Q^3 exact checks on uint64 fingerprint collisions (e.g. values 2*M*2^64). Fixed (ChatGPT's suggested design): candidate checks are counted before they are done; above 4*2^ceil(n/2)+1024, ss_mod switches to ss_heap. Total work, exact checks included, is now O*(2^(n/2)) on every input. At n=28 the case uses 81,920 counted checks instead of 2,097,152. Round 4: stats now report predicted_checks and performed_checks separately; the regression asserts performed_checks <= budget. Modulus search is now bounded at 1,000 tries (a prime is not needed for correctness).",
+   "check": "python check_claims.py G8",
+   "reviewer": "ChatGPT round 5: FIX CONFIRMED"
+  },
+  {
+   "id": "G9",
+   "status": "fixed",
+   "author": "ChatGPT (round 4)",
+   "statement": "enum_weight built 2^(m/2) helper tables even for tiny weights, so max_base did not bound them (base cap 20 -> 1,024-entry tables). Fixed by adopting G10.",
+   "check": "python check_claims.py G9",
+   "reviewer": "ChatGPT round 5: FIX CONFIRMED"
+  },
+  {
+   "id": "G10",
+   "status": "verified",
+   "author": "ChatGPT (round 4)",
+   "statement": "Hybrid enumerator: use the vectorized tables only when they are no larger than the C(m,w) output, otherwise enumerate combinations directly. Adopted into rep.enum_weight. ChatGPT's round4_enum_fix.py passes on the adopted code (273 comparisons; m=64 weights 0/1/2; 20/20 sparse n=128 planted, which is NOT evidence about hard central instances).",
+   "check": "python check_claims.py G10",
+   "reviewer": "ChatGPT round 5: independently confirmed against the adopted implementation"
+  }
+ ],
+ "review_log": "Rounds 1-5: 10 issues found (1 critical false NO), all fixed and covered by regression tests. Round 5: 980/980 fresh pipeline decisions correct; no new correctness issues."
+}

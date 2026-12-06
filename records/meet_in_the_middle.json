@@ -1,0 +1,178 @@
+{
+ "candidate": "meet_in_the_middle",
+ "claim": "The reviewed exact reference (Horowitz\u2013Sahni meet-in-the-middle). Correct on every input; included to show what the growth test reports for a correct exponential algorithm. Steps = subset sums enumerated (2^(n/2) per half) plus sorting.",
+ "status": "PASSED COMPLETED TESTS",
+ "counts": {
+  "attempted": 181,
+  "completed": 181,
+  "correct": 181,
+  "incorrect": 0,
+  "censored": 0,
+  "errors": 0,
+  "witness_verified": 72,
+  "reference_certified": 0
+ },
+ "counterexamples": [],
+ "censored": [],
+ "errors": [],
+ "growth": {
+  "hard_planted": {
+   "axis": "n",
+   "rows": [
+    {
+     "x": 12,
+     "L": 150,
+     "steps": 1024,
+     "seconds": 0.0005,
+     "completed": 4
+    },
+    {
+     "x": 16,
+     "L": 261,
+     "steps": 5120,
+     "seconds": 0.0005,
+     "completed": 4
+    },
+    {
+     "x": 20,
+     "L": 401,
+     "steps": 24576,
+     "seconds": 0.0006,
+     "completed": 4
+    },
+    {
+     "x": 24,
+     "L": 584,
+     "steps": 114688,
+     "seconds": 0.0009,
+     "completed": 4
+    },
+    {
+     "x": 28,
+     "L": 790,
+     "steps": 524288,
+     "seconds": 0.0023,
+     "completed": 4
+    },
+    {
+     "x": 32,
+     "L": 1029,
+     "steps": 2359296,
+     "seconds": 0.0085,
+     "completed": 4
+    },
+    {
+     "x": 36,
+     "L": 1309,
+     "steps": 10485760,
+     "seconds": 0.0365,
+     "completed": 4
+    },
+    {
+     "x": 40,
+     "L": 1604,
+     "steps": 46137344,
+     "seconds": 0.2043,
+     "completed": 4
+    }
+   ],
+   "censored": [],
+   "verdict": {
+    "metric": "steps",
+    "local_exponents": [
+     2.91,
+     3.65,
+     4.1,
+     5.03,
+     5.69,
+     6.2,
+     7.29
+    ],
+    "summary": "RISING LOCAL EXPONENT 2.91 -> 7.29 on the tested range (descriptive; finite data does not determine complexity)"
+   }
+  },
+  "bit_growth": {
+   "axis": "bits",
+   "rows": [
+    {
+     "x": 8,
+     "L": 107,
+     "steps": 1024,
+     "seconds": 0.0004,
+     "completed": 4
+    },
+    {
+     "x": 12,
+     "L": 159,
+     "steps": 1024,
+     "seconds": 0.0003,
+     "completed": 4
+    },
+    {
+     "x": 16,
+     "L": 211,
+     "steps": 1024,
+     "seconds": 0.0003,
+     "completed": 4
+    },
+    {
+     "x": 20,
+     "L": 263,
+     "steps": 1024,
+     "seconds": 0.0003,
+     "completed": 4
+    },
+    {
+     "x": 24,
+     "L": 315,
+     "steps": 1024,
+     "seconds": 0.0003,
+     "completed": 4
+    },
+    {
+     "x": 28,
+     "L": 367,
+     "steps": 1024,
+     "seconds": 0.0003,
+     "completed": 4
+    },
+    {
+     "x": 32,
+     "L": 419,
+     "steps": 1024,
+     "seconds": 0.0003,
+     "completed": 4
+    }
+   ],
+   "censored": [],
+   "verdict": {
+    "metric": "steps",
+    "local_exponents": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "summary": "FLAT LOCAL EXPONENT about 0.0 on the tested range (descriptive; finite data does not determine complexity)"
+   }
+  }
+ },
+ "holdout_seeds": [],
+ "limits": {
+  "wall_seconds": 20.0,
+  "memory_bytes": 2147483648,
+  "step_budget": 200000000
+ },
+ "note": "Steps are self-reported by the candidate and cannot establish complexity on their own (review audit 1).",
+ "env": {
+  "machine": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "python": "3.13.18"
+ },
+ "reproduce": "python harness.py --candidate meet_in_the_middle",
+ "caveats": [
+  "Growth rows average COMPLETED runs only; runs stopped by limits are listed under censored, so later rows can be biased toward easier instances (survivor bias).",
+  "Process isolation with time and memory limits is NOT a security sandbox: do not run untrusted candidate code outside a disposable machine."
+ ]
+}

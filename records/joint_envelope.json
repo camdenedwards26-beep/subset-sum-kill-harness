@@ -1,0 +1,577 @@
+{
+ "candidate": "joint_envelope",
+ "claim": "CLAIM (ChatGPT, harness round 2, KH7): for every exact cardinality c and joint residue r mod M, track the minimum and maximum attainable subset sums; accept iff t lies inside one of these intervals with the right residue. Stronger than independent moduli: it keeps joint congruence and exact cardinality-conditioned extrema. (Sparse states; the state count is not polynomially bounded in general.)",
+ "status": "REFUTED",
+ "counts": {
+  "attempted": 179,
+  "completed": 119,
+  "correct": 116,
+  "incorrect": 3,
+  "censored": 60,
+  "errors": 0,
+  "witness_verified": 0,
+  "reference_certified": 51
+ },
+ "counterexamples": [
+  {
+   "family": "parity_quotient_trap",
+   "size": 8,
+   "seed": 0,
+   "problem": "answered YES, truth is NO",
+   "a": [
+    33734149372356733965,
+    67468298744713467929,
+    33734149372356733965,
+    67468298744713467929,
+    33734149372356733965,
+    67468298744713467929,
+    33734149372356733965,
+    67468298744713467929
+   ],
+   "t": 219271970920318770770,
+   "truth": "no",
+   "truth_witness": null
+  },
+  {
+   "family": "parity_quotient_trap",
+   "size": 12,
+   "seed": 0,
+   "problem": "answered YES, truth is NO",
+   "a": [
+    33734149372356733965,
+    67468298744713467929,
+    33734149372356733965,
+    67468298744713467929,
+    33734149372356733965,
+    67468298744713467929,
+    33734149372356733965,
+    67468298744713467929,
+    33734149372356733965,
+    67468298744713467929,
+    33734149372356733965,
+    67468298744713467929
+   ],
+   "t": 320474419037388972664,
+   "truth": "no",
+   "truth_witness": null
+  },
+  {
+   "family": "parity_quotient_trap",
+   "size": 16,
+   "seed": 0,
+   "problem": "answered YES, truth is NO",
+   "a": [
+    33734149372356733965,
+    67468298744713467929,
+    33734149372356733965,
+    67468298744713467929,
+    33734149372356733965,
+    67468298744713467929,
+    33734149372356733965,
+    67468298744713467929,
+    33734149372356733965,
+    67468298744713467929,
+    33734149372356733965,
+    67468298744713467929,
+    33734149372356733965,
+    67468298744713467929,
+    33734149372356733965,
+    67468298744713467929
+   ],
+   "t": 421676867154459174558,
+   "truth": "no",
+   "truth_witness": null
+  }
+ ],
+ "censored": [
+  [
+   "hard_planted",
+   24,
+   0,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_planted",
+   24,
+   1,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_planted",
+   24,
+   2,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_planted",
+   24,
+   3,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_planted",
+   24,
+   4,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_planted",
+   24,
+   5,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_planted",
+   28,
+   0,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_planted",
+   28,
+   1,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_planted",
+   28,
+   2,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_planted",
+   28,
+   3,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_planted",
+   28,
+   4,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_planted",
+   28,
+   5,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_planted",
+   32,
+   0,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_planted",
+   32,
+   1,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_planted",
+   32,
+   2,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_planted",
+   32,
+   3,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_planted",
+   32,
+   4,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_planted",
+   32,
+   5,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_no",
+   24,
+   0,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_no",
+   24,
+   1,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_no",
+   24,
+   2,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_no",
+   24,
+   3,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_no",
+   24,
+   4,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_no",
+   24,
+   5,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_no",
+   28,
+   0,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_no",
+   28,
+   1,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_no",
+   28,
+   2,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_no",
+   28,
+   3,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_no",
+   28,
+   4,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_no",
+   28,
+   5,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_no",
+   32,
+   0,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_no",
+   32,
+   1,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_no",
+   32,
+   2,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_no",
+   32,
+   3,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_no",
+   32,
+   4,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_no",
+   32,
+   5,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_central",
+   24,
+   0,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_central",
+   24,
+   1,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_central",
+   24,
+   2,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_central",
+   24,
+   3,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_central",
+   24,
+   4,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_central",
+   24,
+   5,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_central",
+   28,
+   0,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_central",
+   28,
+   1,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_central",
+   28,
+   2,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_central",
+   28,
+   3,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_central",
+   28,
+   4,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_central",
+   28,
+   5,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_central",
+   32,
+   0,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_central",
+   32,
+   1,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_central",
+   32,
+   2,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_central",
+   32,
+   3,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_central",
+   32,
+   4,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "hard_central",
+   32,
+   5,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "low_density_no",
+   24,
+   0,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "low_density_no",
+   24,
+   1,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "low_density_no",
+   24,
+   2,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "low_density_no",
+   24,
+   3,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "low_density_no",
+   24,
+   4,
+   "MEMORY_LIMIT"
+  ],
+  [
+   "low_density_no",
+   24,
+   5,
+   "MEMORY_LIMIT"
+  ]
+ ],
+ "errors": [],
+ "growth": {
+  "hard_planted": {
+   "axis": "n",
+   "rows": [
+    {
+     "x": 12,
+     "L": 150,
+     "steps": 4078,
+     "seconds": 0.0017,
+     "completed": 4
+    },
+    {
+     "x": 16,
+     "L": 261,
+     "steps": 64407,
+     "seconds": 0.0354,
+     "completed": 4
+    },
+    {
+     "x": 20,
+     "L": 401,
+     "steps": 1041169,
+     "seconds": 0.745,
+     "completed": 4
+    }
+   ],
+   "censored": [
+    {
+     "x": 24,
+     "censored": 4,
+     "reasons": [
+      "MEMORY_LIMIT"
+     ]
+    }
+   ],
+   "verdict": {
+    "metric": "steps",
+    "local_exponents": [
+     4.98,
+     6.48
+    ],
+    "summary": "IRREGULAR local exponents [4.98, 6.48] (descriptive; finite data does not determine complexity)"
+   }
+  },
+  "bit_growth": {
+   "axis": "bits",
+   "rows": [
+    {
+     "x": 8,
+     "L": 107,
+     "steps": 2626,
+     "seconds": 0.0012,
+     "completed": 4
+    },
+    {
+     "x": 12,
+     "L": 159,
+     "steps": 3996,
+     "seconds": 0.0017,
+     "completed": 4
+    },
+    {
+     "x": 16,
+     "L": 211,
+     "steps": 4093,
+     "seconds": 0.0016,
+     "completed": 4
+    },
+    {
+     "x": 20,
+     "L": 263,
+     "steps": 4095,
+     "seconds": 0.0016,
+     "completed": 4
+    },
+    {
+     "x": 24,
+     "L": 315,
+     "steps": 4095,
+     "seconds": 0.0016,
+     "completed": 4
+    },
+    {
+     "x": 28,
+     "L": 367,
+     "steps": 4095,
+     "seconds": 0.0018,
+     "completed": 4
+    },
+    {
+     "x": 32,
+     "L": 419,
+     "steps": 4095,
+     "seconds": 0.0018,
+     "completed": 4
+    }
+   ],
+   "censored": [],
+   "verdict": {
+    "metric": "steps",
+    "local_exponents": [
+     1.06,
+     0.08,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "summary": "IRREGULAR local exponents [1.06, 0.08, 0.0, 0.0, 0.0, 0.0] (descriptive; finite data does not determine complexity)"
+   }
+  }
+ },
+ "holdout_seeds": [],
+ "limits": {
+  "wall_seconds": 20.0,
+  "memory_bytes": 2147483648,
+  "step_budget": 200000000
+ },
+ "note": "Steps are self-reported by the candidate and cannot establish complexity on their own (review audit 1).",
+ "env": {
+  "machine": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "python": "3.13.18"
+ },
+ "reproduce": "python harness.py --candidate joint_envelope",
+ "caveats": [
+  "Growth rows average COMPLETED runs only; runs stopped by limits are listed under censored, so later rows can be biased toward easier instances (survivor bias).",
+  "Process isolation with time and memory limits is NOT a security sandbox: do not run untrusted candidate code outside a disposable machine."
+ ]
+}
