@@ -1,0 +1,302 @@
+[
+ {
+  "family": "tseitin",
+  "size": 10,
+  "vars": 15,
+  "clauses": 40,
+  "config": "resolution W=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.6
+ },
+ {
+  "family": "tseitin",
+  "size": 10,
+  "vars": 15,
+  "clauses": 40,
+  "config": "affine W=3",
+  "result": "unsat",
+  "derived": 334,
+  "seconds": 0.12
+ },
+ {
+  "family": "tseitin",
+  "size": 10,
+  "vars": 15,
+  "clauses": 40,
+  "config": "affine W=4",
+  "result": "unsat",
+  "derived": 454,
+  "seconds": 0.12
+ },
+ {
+  "family": "tseitin",
+  "size": 20,
+  "vars": 30,
+  "clauses": 80,
+  "config": "resolution W=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 2.43
+ },
+ {
+  "family": "tseitin",
+  "size": 20,
+  "vars": 30,
+  "clauses": 80,
+  "config": "affine W=3",
+  "result": "unsat",
+  "derived": 689,
+  "seconds": 0.52
+ },
+ {
+  "family": "tseitin",
+  "size": 20,
+  "vars": 30,
+  "clauses": 80,
+  "config": "affine W=4",
+  "result": "unsat",
+  "derived": 929,
+  "seconds": 0.53
+ },
+ {
+  "family": "tseitin",
+  "size": 40,
+  "vars": 60,
+  "clauses": 160,
+  "config": "resolution W=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 10.34
+ },
+ {
+  "family": "tseitin",
+  "size": 40,
+  "vars": 60,
+  "clauses": 160,
+  "config": "affine W=3",
+  "result": "unsat",
+  "derived": 1399,
+  "seconds": 2.32
+ },
+ {
+  "family": "tseitin",
+  "size": 40,
+  "vars": 60,
+  "clauses": 160,
+  "config": "affine W=4",
+  "result": "unsat",
+  "derived": 1879,
+  "seconds": 2.31
+ },
+ {
+  "family": "bit_php",
+  "size": 2,
+  "vars": 10,
+  "clauses": 40,
+  "config": "resolution W=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 4.48
+ },
+ {
+  "family": "bit_php",
+  "size": 2,
+  "vars": 10,
+  "clauses": 40,
+  "config": "affine W=3",
+  "result": "closed",
+  "derived": 70,
+  "seconds": 0.12
+ },
+ {
+  "family": "bit_php",
+  "size": 2,
+  "vars": 10,
+  "clauses": 40,
+  "config": "affine W=4",
+  "result": "budget",
+  "derived": 29961,
+  "seconds": 33.16
+ },
+ {
+  "family": "bit_php",
+  "size": 3,
+  "vars": 27,
+  "clauses": 288,
+  "config": "resolution W=3",
+  "result": "TIMEOUT",
+  "derived": 0,
+  "seconds": 60.01
+ },
+ {
+  "family": "bit_php",
+  "size": 3,
+  "vars": 27,
+  "clauses": 288,
+  "config": "affine W=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 3.01
+ },
+ {
+  "family": "bit_php",
+  "size": 3,
+  "vars": 27,
+  "clauses": 288,
+  "config": "affine W=4",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 2.88
+ },
+ {
+  "family": "random_3cnf",
+  "size": 10,
+  "vars": 10,
+  "clauses": 43,
+  "config": "resolution W=3",
+  "result": "TIMEOUT",
+  "derived": 786,
+  "seconds": 60.0
+ },
+ {
+  "family": "random_3cnf",
+  "size": 10,
+  "vars": 10,
+  "clauses": 43,
+  "config": "affine W=3",
+  "result": "unsat",
+  "derived": 354,
+  "seconds": 0.04
+ },
+ {
+  "family": "random_3cnf",
+  "size": 10,
+  "vars": 10,
+  "clauses": 43,
+  "config": "affine W=4",
+  "result": "unsat",
+  "derived": 554,
+  "seconds": 0.04
+ },
+ {
+  "family": "random_3cnf",
+  "size": 15,
+  "vars": 15,
+  "clauses": 64,
+  "config": "resolution W=3",
+  "result": "TIMEOUT",
+  "derived": 1283,
+  "seconds": 60.0
+ },
+ {
+  "family": "random_3cnf",
+  "size": 15,
+  "vars": 15,
+  "clauses": 64,
+  "config": "affine W=3",
+  "result": "unsat",
+  "derived": 2264,
+  "seconds": 0.94
+ },
+ {
+  "family": "random_3cnf",
+  "size": 15,
+  "vars": 15,
+  "clauses": 64,
+  "config": "affine W=4",
+  "result": "unsat",
+  "derived": 2927,
+  "seconds": 0.93
+ },
+ {
+  "family": "random_3cnf",
+  "size": 20,
+  "vars": 20,
+  "clauses": 85,
+  "config": "resolution W=3",
+  "result": "TIMEOUT",
+  "derived": 1005,
+  "seconds": 60.0
+ },
+ {
+  "family": "random_3cnf",
+  "size": 20,
+  "vars": 20,
+  "clauses": 85,
+  "config": "affine W=3",
+  "result": "unsat",
+  "derived": 5837,
+  "seconds": 3.55
+ },
+ {
+  "family": "random_3cnf",
+  "size": 20,
+  "vars": 20,
+  "clauses": 85,
+  "config": "affine W=4",
+  "result": "unsat",
+  "derived": 11456,
+  "seconds": 3.56
+ },
+ {
+  "family": "random_3cnf",
+  "size": 25,
+  "vars": 25,
+  "clauses": 106,
+  "config": "resolution W=3",
+  "result": "TIMEOUT",
+  "derived": 629,
+  "seconds": 60.0
+ },
+ {
+  "family": "random_3cnf",
+  "size": 25,
+  "vars": 25,
+  "clauses": 106,
+  "config": "affine W=3",
+  "result": "unsat",
+  "derived": 25818,
+  "seconds": 32.07
+ },
+ {
+  "family": "random_3cnf",
+  "size": 25,
+  "vars": 25,
+  "clauses": 106,
+  "config": "affine W=4",
+  "result": "budget",
+  "derived": 29895,
+  "seconds": 7.97
+ },
+ {
+  "family": "random_3cnf",
+  "size": 30,
+  "vars": 30,
+  "clauses": 128,
+  "config": "resolution W=3",
+  "result": "TIMEOUT",
+  "derived": 540,
+  "seconds": 60.0
+ },
+ {
+  "family": "random_3cnf",
+  "size": 30,
+  "vars": 30,
+  "clauses": 128,
+  "config": "affine W=3",
+  "result": "budget",
+  "derived": 29873,
+  "seconds": 55.18
+ },
+ {
+  "family": "random_3cnf",
+  "size": 30,
+  "vars": 30,
+  "clauses": 128,
+  "config": "affine W=4",
+  "result": "budget",
+  "derived": 29873,
+  "seconds": 8.18
+ }
+]

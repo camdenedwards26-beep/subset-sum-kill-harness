@@ -1,0 +1,442 @@
+[
+ {
+  "family": "tseitin",
+  "size": 8,
+  "vars": 12,
+  "clauses": 32,
+  "config": "resolution W=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.02
+ },
+ {
+  "family": "tseitin",
+  "size": 8,
+  "vars": 12,
+  "clauses": 32,
+  "config": "affine W=2 S=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.02
+ },
+ {
+  "family": "tseitin",
+  "size": 8,
+  "vars": 12,
+  "clauses": 32,
+  "config": "affine W=3 S=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.03
+ },
+ {
+  "family": "tseitin",
+  "size": 8,
+  "vars": 12,
+  "clauses": 32,
+  "config": "window parity w=4",
+  "result": "unsat",
+  "derived": 8,
+  "seconds": 0.0
+ },
+ {
+  "family": "tseitin",
+  "size": 10,
+  "vars": 15,
+  "clauses": 40,
+  "config": "resolution W=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.05
+ },
+ {
+  "family": "tseitin",
+  "size": 10,
+  "vars": 15,
+  "clauses": 40,
+  "config": "affine W=2 S=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.05
+ },
+ {
+  "family": "tseitin",
+  "size": 10,
+  "vars": 15,
+  "clauses": 40,
+  "config": "affine W=3 S=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.04
+ },
+ {
+  "family": "tseitin",
+  "size": 10,
+  "vars": 15,
+  "clauses": 40,
+  "config": "window parity w=4",
+  "result": "unsat",
+  "derived": 10,
+  "seconds": 0.0
+ },
+ {
+  "family": "tseitin",
+  "size": 12,
+  "vars": 18,
+  "clauses": 48,
+  "config": "resolution W=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.06
+ },
+ {
+  "family": "tseitin",
+  "size": 12,
+  "vars": 18,
+  "clauses": 48,
+  "config": "affine W=2 S=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.06
+ },
+ {
+  "family": "tseitin",
+  "size": 12,
+  "vars": 18,
+  "clauses": 48,
+  "config": "affine W=3 S=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.06
+ },
+ {
+  "family": "tseitin",
+  "size": 12,
+  "vars": 18,
+  "clauses": 48,
+  "config": "window parity w=4",
+  "result": "unsat",
+  "derived": 12,
+  "seconds": 0.0
+ },
+ {
+  "family": "tseitin",
+  "size": 14,
+  "vars": 21,
+  "clauses": 56,
+  "config": "resolution W=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.08
+ },
+ {
+  "family": "tseitin",
+  "size": 14,
+  "vars": 21,
+  "clauses": 56,
+  "config": "affine W=2 S=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.08
+ },
+ {
+  "family": "tseitin",
+  "size": 14,
+  "vars": 21,
+  "clauses": 56,
+  "config": "affine W=3 S=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.08
+ },
+ {
+  "family": "tseitin",
+  "size": 14,
+  "vars": 21,
+  "clauses": 56,
+  "config": "window parity w=4",
+  "result": "unsat",
+  "derived": 14,
+  "seconds": 0.0
+ },
+ {
+  "family": "tseitin",
+  "size": 16,
+  "vars": 24,
+  "clauses": 64,
+  "config": "resolution W=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.11
+ },
+ {
+  "family": "tseitin",
+  "size": 16,
+  "vars": 24,
+  "clauses": 64,
+  "config": "affine W=2 S=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.11
+ },
+ {
+  "family": "tseitin",
+  "size": 16,
+  "vars": 24,
+  "clauses": 64,
+  "config": "affine W=3 S=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.11
+ },
+ {
+  "family": "tseitin",
+  "size": 16,
+  "vars": 24,
+  "clauses": 64,
+  "config": "window parity w=4",
+  "result": "unsat",
+  "derived": 16,
+  "seconds": 0.0
+ },
+ {
+  "family": "bit_php",
+  "size": 2,
+  "vars": 10,
+  "clauses": 40,
+  "config": "resolution W=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.08
+ },
+ {
+  "family": "bit_php",
+  "size": 2,
+  "vars": 10,
+  "clauses": 40,
+  "config": "affine W=2 S=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.08
+ },
+ {
+  "family": "bit_php",
+  "size": 2,
+  "vars": 10,
+  "clauses": 40,
+  "config": "affine W=3 S=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.08
+ },
+ {
+  "family": "bit_php",
+  "size": 2,
+  "vars": 10,
+  "clauses": 40,
+  "config": "window parity w=4",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.0
+ },
+ {
+  "family": "random_3cnf",
+  "size": 10,
+  "vars": 10,
+  "clauses": 43,
+  "config": "resolution W=3",
+  "result": "unsat",
+  "derived": 1129,
+  "seconds": 10.39
+ },
+ {
+  "family": "random_3cnf",
+  "size": 10,
+  "vars": 10,
+  "clauses": 43,
+  "config": "affine W=2 S=3",
+  "result": "budget",
+  "derived": 5960,
+  "seconds": 4.03
+ },
+ {
+  "family": "random_3cnf",
+  "size": 10,
+  "vars": 10,
+  "clauses": 43,
+  "config": "affine W=3 S=3",
+  "result": "budget",
+  "derived": 5960,
+  "seconds": 3.95
+ },
+ {
+  "family": "random_3cnf",
+  "size": 10,
+  "vars": 10,
+  "clauses": 43,
+  "config": "window parity w=4",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.0
+ },
+ {
+  "family": "random_3cnf",
+  "size": 14,
+  "vars": 14,
+  "clauses": 60,
+  "config": "resolution W=3",
+  "result": "TIMEOUT",
+  "derived": null,
+  "seconds": 20.0
+ },
+ {
+  "family": "random_3cnf",
+  "size": 14,
+  "vars": 14,
+  "clauses": 60,
+  "config": "affine W=2 S=3",
+  "result": "budget",
+  "derived": 5941,
+  "seconds": 5.08
+ },
+ {
+  "family": "random_3cnf",
+  "size": 14,
+  "vars": 14,
+  "clauses": 60,
+  "config": "affine W=3 S=3",
+  "result": "budget",
+  "derived": 5941,
+  "seconds": 3.65
+ },
+ {
+  "family": "random_3cnf",
+  "size": 14,
+  "vars": 14,
+  "clauses": 60,
+  "config": "window parity w=4",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.01
+ },
+ {
+  "family": "random_3cnf",
+  "size": 18,
+  "vars": 18,
+  "clauses": 77,
+  "config": "resolution W=3",
+  "result": "TIMEOUT",
+  "derived": null,
+  "seconds": 20.0
+ },
+ {
+  "family": "random_3cnf",
+  "size": 18,
+  "vars": 18,
+  "clauses": 77,
+  "config": "affine W=2 S=3",
+  "result": "closed",
+  "derived": 13,
+  "seconds": 0.17
+ },
+ {
+  "family": "random_3cnf",
+  "size": 18,
+  "vars": 18,
+  "clauses": 77,
+  "config": "affine W=3 S=3",
+  "result": "budget",
+  "derived": 5925,
+  "seconds": 10.7
+ },
+ {
+  "family": "random_3cnf",
+  "size": 18,
+  "vars": 18,
+  "clauses": 77,
+  "config": "window parity w=4",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.01
+ },
+ {
+  "family": "random_3cnf",
+  "size": 22,
+  "vars": 22,
+  "clauses": 94,
+  "config": "resolution W=3",
+  "result": "TIMEOUT",
+  "derived": null,
+  "seconds": 20.0
+ },
+ {
+  "family": "random_3cnf",
+  "size": 22,
+  "vars": 22,
+  "clauses": 94,
+  "config": "affine W=2 S=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.23
+ },
+ {
+  "family": "random_3cnf",
+  "size": 22,
+  "vars": 22,
+  "clauses": 94,
+  "config": "affine W=3 S=3",
+  "result": "TIMEOUT",
+  "derived": null,
+  "seconds": 20.0
+ },
+ {
+  "family": "random_3cnf",
+  "size": 22,
+  "vars": 22,
+  "clauses": 94,
+  "config": "window parity w=4",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.01
+ },
+ {
+  "family": "random_3cnf",
+  "size": 26,
+  "vars": 26,
+  "clauses": 111,
+  "config": "resolution W=3",
+  "result": "TIMEOUT",
+  "derived": null,
+  "seconds": 20.0
+ },
+ {
+  "family": "random_3cnf",
+  "size": 26,
+  "vars": 26,
+  "clauses": 111,
+  "config": "affine W=2 S=3",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.36
+ },
+ {
+  "family": "random_3cnf",
+  "size": 26,
+  "vars": 26,
+  "clauses": 111,
+  "config": "affine W=3 S=3",
+  "result": "budget",
+  "derived": 5890,
+  "seconds": 20.0
+ },
+ {
+  "family": "random_3cnf",
+  "size": 26,
+  "vars": 26,
+  "clauses": 111,
+  "config": "window parity w=4",
+  "result": "closed",
+  "derived": 0,
+  "seconds": 0.01
+ }
+]

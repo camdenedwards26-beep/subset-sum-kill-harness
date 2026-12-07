@@ -1,3 +1,12 @@
+# P = NP algorithm search tools: Subset Sum, SAT, and OpenGoat L-alg-006
+
+Three related, independently reviewed toolkits for OpenGoat's P = NP algorithm-search program:
+1. **Subset Sum** (this folder): a harness that kills candidate fast subset-sum deciders on certified and proof-backed instance families, plus a reviewed exact reference solver.
+2. **SAT** (`sat/`): the same harness design for L-alg-001 ("SAT is in P"). It tests clause learning with parity reasoning (OpenGoat's candidate 3), semantic parity extraction, and bounded affine (Res(lin)-style) saturation with Gaussian substitution, against Tseitin, bit pigeonhole and random 3-CNF. Main finding: parity reasoning wins only where the hardness IS parity.
+3. **L-alg-006 workbench** (`reslin/`): an exact checker for OpenGoat's syntactic integer Res(lin), polynomial building blocks, complete checked refutations of the bit pigeonhole principle up to 8 holes, and a precisely located obstacle (conditional counting past the first bit). The conjecture remains open.
+
+Everything was built in an adversarial loop: Claude builds, ChatGPT independently re-runs and attacks, and every finding is fixed and kept as a test. Nothing here is evidence for P = NP or P ≠ NP.
+
 # Subset-sum candidate-killing harness
 
 A tool for OpenGoat-style "P = NP algorithm search" on Subset Sum: plug in a candidate

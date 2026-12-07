@@ -1,0 +1,214 @@
+{
+ "candidate": "cdcl_resolution",
+ "claim": "CLAIM under test: plain clause learning (CaDiCaL), i.e. a resolution-based method, decides SAT in polynomial time. (Expected to die on Tseitin, bit PHP and random 3-CNF: resolution lower bounds are known for all three.)",
+ "status": "PASSED COMPLETED TESTS",
+ "counts": {
+  "attempted": 32,
+  "completed": 32,
+  "correct": 32,
+  "incorrect": 0,
+  "censored": 0,
+  "errors": 0,
+  "witness_verified": 9,
+  "reference_certified": 0
+ },
+ "counterexamples": [],
+ "censored": [],
+ "errors": [],
+ "growth": {
+  "tseitin": {
+   "axis": "vertices",
+   "rows": [
+    {
+     "x": 20,
+     "L": 240,
+     "steps": 506,
+     "seconds": 0.002,
+     "completed": 3
+    },
+    {
+     "x": 30,
+     "L": 360,
+     "steps": 1635,
+     "seconds": 0.007,
+     "completed": 3
+    },
+    {
+     "x": 40,
+     "L": 480,
+     "steps": 1975,
+     "seconds": 0.008,
+     "completed": 3
+    },
+    {
+     "x": 50,
+     "L": 600,
+     "steps": 15147,
+     "seconds": 0.079,
+     "completed": 3
+    },
+    {
+     "x": 60,
+     "L": 720,
+     "steps": 494916,
+     "seconds": 3.288,
+     "completed": 3
+    },
+    {
+     "x": 70,
+     "L": 840,
+     "steps": 712204,
+     "seconds": 4.975,
+     "completed": 3
+    }
+   ],
+   "censored": [
+    {
+     "x": 80,
+     "censored": 3,
+     "reasons": [
+      "TIME_LIMIT"
+     ]
+    }
+   ],
+   "verdict": {
+    "metric": "steps",
+    "local_exponents": [
+     2.89,
+     0.66,
+     9.13,
+     19.12,
+     2.36
+    ],
+    "summary": "IRREGULAR local exponents [2.89, 0.66, 9.13, 19.12, 2.36] (descriptive; finite data does not determine complexity)"
+   }
+  },
+  "bit_php": {
+   "axis": "l (2^l+1 pigeons)",
+   "rows": [
+    {
+     "x": 2,
+     "L": 160,
+     "steps": 47,
+     "seconds": 0.001,
+     "completed": 1
+    },
+    {
+     "x": 3,
+     "L": 1728,
+     "steps": 6551,
+     "seconds": 0.028,
+     "completed": 1
+    }
+   ],
+   "censored": [
+    {
+     "x": 4,
+     "censored": 1,
+     "reasons": [
+      "TIME_LIMIT"
+     ]
+    }
+   ],
+   "verdict": {
+    "metric": "steps",
+    "local_exponents": [],
+    "summary": "too few completed points"
+   }
+  },
+  "random_3cnf": {
+   "axis": "variables",
+   "rows": [
+    {
+     "x": 50,
+     "L": 639,
+     "steps": 93,
+     "seconds": 0.001,
+     "completed": 3
+    },
+    {
+     "x": 75,
+     "L": 960,
+     "steps": 272,
+     "seconds": 0.002,
+     "completed": 3
+    },
+    {
+     "x": 100,
+     "L": 1278,
+     "steps": 727,
+     "seconds": 0.004,
+     "completed": 3
+    },
+    {
+     "x": 125,
+     "L": 1596,
+     "steps": 1246,
+     "seconds": 0.008,
+     "completed": 3
+    },
+    {
+     "x": 150,
+     "L": 1917,
+     "steps": 4567,
+     "seconds": 0.038,
+     "completed": 3
+    },
+    {
+     "x": 175,
+     "L": 2238,
+     "steps": 13999,
+     "seconds": 0.152,
+     "completed": 3
+    },
+    {
+     "x": 200,
+     "L": 2556,
+     "steps": 17895,
+     "seconds": 0.218,
+     "completed": 3
+    },
+    {
+     "x": 250,
+     "L": 3195,
+     "steps": 134939,
+     "seconds": 2.574,
+     "completed": 3
+    },
+    {
+     "x": 300,
+     "L": 3834,
+     "steps": 678130,
+     "seconds": 24.196,
+     "completed": 3
+    }
+   ],
+   "censored": [],
+   "verdict": {
+    "metric": "steps",
+    "local_exponents": [
+     2.64,
+     3.44,
+     2.42,
+     7.09,
+     7.23,
+     1.85,
+     9.05,
+     8.86
+    ],
+    "summary": "IRREGULAR local exponents [2.64, 3.44, 2.42, 7.09, 7.23, 1.85, 9.05, 8.86] (descriptive; finite data does not determine complexity)"
+   }
+  }
+ },
+ "limits": {
+  "wall_seconds": 60.0,
+  "memory_bytes": 3221225472,
+  "conflict_budget": 20000000
+ },
+ "note": "Work = solver conflicts. Growth is fitted against total formula size (literal count); labels are descriptive only.",
+ "env": {
+  "machine": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "python": "3.13.18"
+ },
+ "reproduce": "python sat_harness.py --candidate cdcl_resolution"
+}
