@@ -1,0 +1,98 @@
+{
+ "2": {
+  "cdcl_unitprop": {
+   "res": false,
+   "conflicts": 2,
+   "secs": 0.0
+  },
+  "cpsat_bits": {
+   "res": "INFEASIBLE",
+   "branches": 0,
+   "conflicts": 0,
+   "secs": 0.08
+  },
+  "cpsat_integer_alldiff": {
+   "res": "INFEASIBLE",
+   "branches": 0,
+   "conflicts": 0,
+   "secs": 0.0
+  }
+ },
+ "4": {
+  "cdcl_unitprop": {
+   "res": false,
+   "conflicts": 55,
+   "secs": 0.0
+  },
+  "cpsat_bits": {
+   "res": "INFEASIBLE",
+   "branches": 0,
+   "conflicts": 0,
+   "secs": 0.0
+  },
+  "cpsat_integer_alldiff": {
+   "res": "INFEASIBLE",
+   "branches": 0,
+   "conflicts": 0,
+   "secs": 0.0
+  }
+ },
+ "8": {
+  "cdcl_unitprop": {
+   "res": false,
+   "conflicts": 8904,
+   "secs": 0.06
+  },
+  "cpsat_bits": {
+   "res": "INFEASIBLE",
+   "branches": 25729,
+   "conflicts": 6492,
+   "secs": 0.07
+  },
+  "cpsat_integer_alldiff": {
+   "res": "INFEASIBLE",
+   "branches": 0,
+   "conflicts": 0,
+   "secs": 0.0
+  }
+ },
+ "16": {
+  "cdcl_unitprop": {
+   "res": false,
+   "conflicts": 15838536,
+   "secs": 351.25
+  },
+  "cpsat_bits": {
+   "res": "UNKNOWN",
+   "branches": 6436249,
+   "conflicts": 4305115,
+   "secs": 60.0
+  },
+  "cpsat_integer_alldiff": {
+   "res": "INFEASIBLE",
+   "branches": 0,
+   "conflicts": 0,
+   "secs": 0.0
+  }
+ },
+ "32": {
+  "cdcl_unitprop": "skipped",
+  "cpsat_bits": "skipped",
+  "cpsat_integer_alldiff": {
+   "res": "INFEASIBLE",
+   "branches": 0,
+   "conflicts": 0,
+   "secs": 0.0
+  }
+ },
+ "64": {
+  "cdcl_unitprop": "skipped",
+  "cpsat_bits": "skipped",
+  "cpsat_integer_alldiff": {
+   "res": "INFEASIBLE",
+   "branches": 0,
+   "conflicts": 0,
+   "secs": 0.0
+  }
+ }
+}

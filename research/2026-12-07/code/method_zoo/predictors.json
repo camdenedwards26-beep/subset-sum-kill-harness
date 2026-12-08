@@ -1,0 +1,34 @@
+{
+ "12": {
+  "modular_conditions": 0.52,
+  "logistic_regression": 0.51625,
+  "random_forest": 0.53125,
+  "gradient_boosting": 0.5075,
+  "neural_net_mlp": 0.5025,
+  "k_nearest_neighbors": 0.54125
+ },
+ "16": {
+  "modular_conditions": 0.5,
+  "logistic_regression": 0.53125,
+  "random_forest": 0.5225,
+  "gradient_boosting": 0.51125,
+  "neural_net_mlp": 0.4975,
+  "k_nearest_neighbors": 0.50125
+ },
+ "20": {
+  "modular_conditions": 0.5,
+  "logistic_regression": 0.5025,
+  "random_forest": 0.51,
+  "gradient_boosting": 0.50875,
+  "neural_net_mlp": 0.49,
+  "k_nearest_neighbors": 0.495
+ },
+ "24": {
+  "modular_conditions": 0.5,
+  "logistic_regression": 0.50625,
+  "random_forest": 0.525,
+  "gradient_boosting": 0.55,
+  "neural_net_mlp": 0.52875,
+  "k_nearest_neighbors": 0.5
+ }
+}

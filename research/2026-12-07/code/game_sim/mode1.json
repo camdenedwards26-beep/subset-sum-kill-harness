@@ -1,0 +1,802 @@
+[
+ {
+  "n": 16,
+  "d": 0.5,
+  "bits": 32,
+  "dfs_desc": {
+   "med": 7922,
+   "yes": 0,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 7922,
+   "yes": 0,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 8263,
+   "yes": 0,
+   "capped": 0
+  }
+ },
+ {
+  "n": 16,
+  "d": 0.75,
+  "bits": 21,
+  "dfs_desc": {
+   "med": 7649,
+   "yes": 0,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 7649,
+   "yes": 0,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 8537,
+   "yes": 0,
+   "capped": 0
+  }
+ },
+ {
+  "n": 16,
+  "d": 1.0,
+  "bits": 16,
+  "dfs_desc": {
+   "med": 6569,
+   "yes": 6,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 6523,
+   "yes": 6,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 6301,
+   "yes": 6,
+   "capped": 0
+  }
+ },
+ {
+  "n": 16,
+  "d": 1.25,
+  "bits": 13,
+  "dfs_desc": {
+   "med": 644,
+   "yes": 14,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 623,
+   "yes": 14,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 1092,
+   "yes": 14,
+   "capped": 0
+  }
+ },
+ {
+  "n": 16,
+  "d": 1.5,
+  "bits": 11,
+  "dfs_desc": {
+   "med": 174,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 174,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 203,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 16,
+  "d": 2.0,
+  "bits": 8,
+  "dfs_desc": {
+   "med": 81,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 75,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 84,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 16,
+  "d": 3.0,
+  "bits": 5,
+  "dfs_desc": {
+   "med": 16,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 16,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 7,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 20,
+  "d": 0.5,
+  "bits": 40,
+  "dfs_desc": {
+   "med": 101369,
+   "yes": 0,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 101369,
+   "yes": 0,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 94871,
+   "yes": 0,
+   "capped": 0
+  }
+ },
+ {
+  "n": 20,
+  "d": 0.75,
+  "bits": 27,
+  "dfs_desc": {
+   "med": 104894,
+   "yes": 0,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 104894,
+   "yes": 0,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 99819,
+   "yes": 0,
+   "capped": 0
+  }
+ },
+ {
+  "n": 20,
+  "d": 1.0,
+  "bits": 20,
+  "dfs_desc": {
+   "med": 48398,
+   "yes": 6,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 48016,
+   "yes": 6,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 73005,
+   "yes": 6,
+   "capped": 0
+  }
+ },
+ {
+  "n": 20,
+  "d": 1.25,
+  "bits": 16,
+  "dfs_desc": {
+   "med": 12185,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 11859,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 12096,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 20,
+  "d": 1.5,
+  "bits": 13,
+  "dfs_desc": {
+   "med": 579,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 524,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 1225,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 20,
+  "d": 2.0,
+  "bits": 10,
+  "dfs_desc": {
+   "med": 150,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 141,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 157,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 20,
+  "d": 3.0,
+  "bits": 7,
+  "dfs_desc": {
+   "med": 30,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 30,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 16,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 24,
+  "d": 0.5,
+  "bits": 48,
+  "dfs_desc": {
+   "med": 1029782,
+   "yes": 0,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 1029782,
+   "yes": 0,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 1177687,
+   "yes": 0,
+   "capped": 0
+  }
+ },
+ {
+  "n": 24,
+  "d": 0.75,
+  "bits": 32,
+  "dfs_desc": {
+   "med": 1199351,
+   "yes": 0,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 1199351,
+   "yes": 0,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 1306791,
+   "yes": 0,
+   "capped": 0
+  }
+ },
+ {
+  "n": 24,
+  "d": 1.0,
+  "bits": 24,
+  "dfs_desc": {
+   "med": 1064237,
+   "yes": 1,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 1055047,
+   "yes": 1,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 1167495,
+   "yes": 1,
+   "capped": 0
+  }
+ },
+ {
+  "n": 24,
+  "d": 1.25,
+  "bits": 19,
+  "dfs_desc": {
+   "med": 61792,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 59744,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 94709,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 24,
+  "d": 1.5,
+  "bits": 16,
+  "dfs_desc": {
+   "med": 5161,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 5110,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 8002,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 24,
+  "d": 2.0,
+  "bits": 12,
+  "dfs_desc": {
+   "med": 374,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 367,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 430,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 24,
+  "d": 3.0,
+  "bits": 8,
+  "dfs_desc": {
+   "med": 66,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 66,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 30,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 28,
+  "d": 0.5,
+  "bits": 56,
+  "dfs_desc": {
+   "med": 12045647,
+   "yes": 0,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 12045647,
+   "yes": 0,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 13528837,
+   "yes": 0,
+   "capped": 0
+  }
+ },
+ {
+  "n": 28,
+  "d": 0.75,
+  "bits": 37,
+  "dfs_desc": {
+   "med": 17105642,
+   "yes": 0,
+   "capped": 1
+  },
+  "dfs_desc_memo": {
+   "med": 17105630,
+   "yes": 0,
+   "capped": 1
+  },
+  "closest_fit": {
+   "med": 15236213,
+   "yes": 0,
+   "capped": 0
+  }
+ },
+ {
+  "n": 28,
+  "d": 1.0,
+  "bits": 28,
+  "dfs_desc": {
+   "med": 11922605,
+   "yes": 5,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 11848079,
+   "yes": 5,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 12551105,
+   "yes": 5,
+   "capped": 0
+  }
+ },
+ {
+  "n": 28,
+  "d": 1.25,
+  "bits": 22,
+  "dfs_desc": {
+   "med": 535986,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 520299,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 707335,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 28,
+  "d": 1.5,
+  "bits": 19,
+  "dfs_desc": {
+   "med": 58106,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 56538,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 98311,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 28,
+  "d": 2.0,
+  "bits": 14,
+  "dfs_desc": {
+   "med": 2887,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 2635,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 2696,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 28,
+  "d": 3.0,
+  "bits": 9,
+  "dfs_desc": {
+   "med": 118,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 118,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 73,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 32,
+  "d": 0.75,
+  "bits": 43,
+  "dfs_desc": {
+   "med": 30000001,
+   "yes": 0,
+   "capped": 15
+  },
+  "dfs_desc_memo": {
+   "med": 30000001,
+   "yes": 0,
+   "capped": 15
+  },
+  "closest_fit": {
+   "med": 30000001,
+   "yes": 0,
+   "capped": 15
+  }
+ },
+ {
+  "n": 32,
+  "d": 1.0,
+  "bits": 32,
+  "dfs_desc": {
+   "med": 30000001,
+   "yes": 1,
+   "capped": 14
+  },
+  "dfs_desc_memo": {
+   "med": 30000001,
+   "yes": 1,
+   "capped": 14
+  },
+  "closest_fit": {
+   "med": 30000001,
+   "yes": 0,
+   "capped": 15
+  }
+ },
+ {
+  "n": 32,
+  "d": 1.25,
+  "bits": 26,
+  "dfs_desc": {
+   "med": 6679061,
+   "yes": 12,
+   "capped": 3
+  },
+  "dfs_desc_memo": {
+   "med": 6572351,
+   "yes": 12,
+   "capped": 3
+  },
+  "closest_fit": {
+   "med": 4968817,
+   "yes": 13,
+   "capped": 2
+  }
+ },
+ {
+  "n": 32,
+  "d": 1.5,
+  "bits": 21,
+  "dfs_desc": {
+   "med": 180095,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 171606,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 170873,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 32,
+  "d": 2.0,
+  "bits": 16,
+  "dfs_desc": {
+   "med": 4242,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 4198,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 6324,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 32,
+  "d": 3.0,
+  "bits": 11,
+  "dfs_desc": {
+   "med": 551,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 523,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 743,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 36,
+  "d": 0.75,
+  "bits": 48,
+  "dfs_desc": {
+   "med": 30000001,
+   "yes": 0,
+   "capped": 15
+  },
+  "dfs_desc_memo": {
+   "med": 30000001,
+   "yes": 0,
+   "capped": 15
+  },
+  "closest_fit": {
+   "med": 30000001,
+   "yes": 0,
+   "capped": 15
+  }
+ },
+ {
+  "n": 36,
+  "d": 1.0,
+  "bits": 36,
+  "dfs_desc": {
+   "med": 30000001,
+   "yes": 0,
+   "capped": 15
+  },
+  "dfs_desc_memo": {
+   "med": 30000001,
+   "yes": 0,
+   "capped": 15
+  },
+  "closest_fit": {
+   "med": 30000001,
+   "yes": 0,
+   "capped": 15
+  }
+ },
+ {
+  "n": 36,
+  "d": 1.25,
+  "bits": 29,
+  "dfs_desc": {
+   "med": 30000001,
+   "yes": 6,
+   "capped": 9
+  },
+  "dfs_desc_memo": {
+   "med": 30000001,
+   "yes": 6,
+   "capped": 9
+  },
+  "closest_fit": {
+   "med": 30000001,
+   "yes": 7,
+   "capped": 8
+  }
+ },
+ {
+  "n": 36,
+  "d": 1.5,
+  "bits": 24,
+  "dfs_desc": {
+   "med": 936321,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 915881,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 1187407,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 36,
+  "d": 2.0,
+  "bits": 18,
+  "dfs_desc": {
+   "med": 32431,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 30989,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 49809,
+   "yes": 15,
+   "capped": 0
+  }
+ },
+ {
+  "n": 36,
+  "d": 3.0,
+  "bits": 12,
+  "dfs_desc": {
+   "med": 210,
+   "yes": 15,
+   "capped": 0
+  },
+  "dfs_desc_memo": {
+   "med": 195,
+   "yes": 15,
+   "capped": 0
+  },
+  "closest_fit": {
+   "med": 128,
+   "yes": 15,
+   "capped": 0
+  }
+ }
+]
