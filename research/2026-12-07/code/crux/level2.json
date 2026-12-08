@@ -1,0 +1,46 @@
+{
+ "2": {
+  "min_image_found": [
+   9,
+   1
+  ],
+  "lemma_bound": 2,
+  "ok": true
+ },
+ "3": {
+  "min_image_found": [
+   27,
+   1
+  ],
+  "lemma_bound": 2,
+  "ok": true
+ },
+ "4": {
+  "min_image_found": [
+   189,
+   3
+  ],
+  "lemma_bound": 4,
+  "ok": true
+ },
+ "5": {
+  "min_image_found": null,
+  "lemma_bound": 4,
+  "ok": true
+ },
+ "6": {
+  "min_image_found": null,
+  "lemma_bound": 8,
+  "ok": true
+ },
+ "7": {
+  "min_image_found": null,
+  "lemma_bound": 8,
+  "ok": true
+ },
+ "8": {
+  "min_image_found": null,
+  "lemma_bound": 16,
+  "ok": true
+ }
+}
