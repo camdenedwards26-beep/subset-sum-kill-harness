@@ -883,5 +883,35 @@
    59,
    61
   ]
+ },
+ {
+  "solver": "hgj3",
+  "n": 72,
+  "seed": 72000,
+  "instance": "common.planted(n, n, n//2, seed)",
+  "ms": [
+   0,
+   0,
+   0
+  ],
+  "ks": [
+   31,
+   13,
+   1
+  ],
+  "D": 3,
+  "result": "NOT FOUND",
+  "time_s": 1800.0137616509999,
+  "peak_kb": 2730104,
+  "iters": 867,
+  "overflow_iters": 866,
+  "model_cost_log2": 32.438411650222605,
+  "max_lists": {
+   "base": 7140,
+   "L1": 0,
+   "L2": 0,
+   "L3": 2256940
+  },
+  "witness": null
  }
 ]

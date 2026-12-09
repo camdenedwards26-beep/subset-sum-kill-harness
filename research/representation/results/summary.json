@@ -37,12 +37,36 @@
      "time_per_iter": 1.2383880053134309,
      "time_per_success": 33.188798542399944,
      "success_per_iter": 0.03731343283582089
+    },
+    {
+     "n": 72,
+     "runs": 5,
+     "success": 5,
+     "median_s": 78.74767002299996,
+     "mean_s": 130.8920425342,
+     "peak_mb": 1610.41015625,
+     "median_iters": 7.0,
+     "time_per_iter": 11.481758117035087,
+     "time_per_success": 130.8920425342,
+     "success_per_iter": 0.08771929824561403
+    },
+    {
+     "n": 80,
+     "runs": 1,
+     "success": 1,
+     "median_s": 1201.647761653,
+     "mean_s": 1201.647761653,
+     "peak_mb": 7673.22265625,
+     "median_iters": 21.0,
+     "time_per_iter": 57.221321983476194,
+     "time_per_success": 1201.647761653,
+     "success_per_iter": 0.047619047619047616
     }
    ],
-   "time_exponent": 0.3422335665545479,
-   "time_exponent_n56plus": null,
-   "per_iteration_exponent": 0.31216314844600923,
-   "memory_exponent": 0.23329868398112036
+   "time_exponent": 0.3368811170652461,
+   "time_exponent_n56plus": 0.3562913249537471,
+   "per_iteration_exponent": 0.3378619789825916,
+   "memory_exponent": 0.2847333353941842
   },
   "hgj3": {
    "table": [
@@ -81,11 +105,23 @@
      "time_per_iter": 6.8360192914444475,
      "time_per_success": 24.60966944920001,
      "success_per_iter": 0.2777777777777778
+    },
+    {
+     "n": 72,
+     "runs": 1,
+     "success": 0,
+     "median_s": 1800.0137616509999,
+     "mean_s": 1800.0137616509999,
+     "peak_mb": 2666.1171875,
+     "median_iters": 867.0,
+     "time_per_iter": 2.0761404401972317,
+     "time_per_success": null,
+     "success_per_iter": 0.0
     }
    ],
    "time_exponent": 0.3375647518279742,
    "time_exponent_n56plus": null,
-   "per_iteration_exponent": 0.37072192162164785,
+   "per_iteration_exponent": 0.1875866403593913,
    "memory_exponent": 0.3167060403359337
   },
   "bcj3": {
@@ -116,21 +152,33 @@
     },
     {
      "n": 64,
-     "runs": 4,
-     "success": 4,
-     "median_s": 31.57605823450001,
-     "mean_s": 41.34009273950005,
+     "runs": 5,
+     "success": 5,
+     "median_s": 35.286692839000125,
+     "mean_s": 40.12941275940007,
      "peak_mb": 418.02734375,
-     "median_iters": 9.5,
-     "time_per_iter": 3.307207419160004,
-     "time_per_success": 41.34009273950005,
-     "success_per_iter": 0.08
+     "median_iters": 11.0,
+     "time_per_iter": 3.2892961278196777,
+     "time_per_success": 40.12941275940007,
+     "success_per_iter": 0.08196721311475409
+    },
+    {
+     "n": 72,
+     "runs": 3,
+     "success": 3,
+     "median_s": 658.9510894790001,
+     "mean_s": 590.2408234399999,
+     "peak_mb": 2454.47265625,
+     "median_iters": 31.0,
+     "time_per_iter": 21.080029408571427,
+     "time_per_success": 590.2408234399999,
+     "success_per_iter": 0.03571428571428571
     }
    ],
-   "time_exponent": 0.2478502235831123,
-   "time_exponent_n56plus": null,
-   "per_iteration_exponent": 0.25411928019534263,
-   "memory_exponent": 0.20134365266872856
+   "time_exponent": 0.311836542210693,
+   "time_exponent_n56plus": 0.3388508670433146,
+   "per_iteration_exponent": 0.27105731943698186,
+   "memory_exponent": 0.2333178057349882
   }
  },
  "task2": [
@@ -259,6 +307,472 @@
    "series": "fix 2: exclusion guess + dedup_mitm",
    "median_work": 93.0,
    "log2_over_n": 0.13623247523141732
+  },
+  {
+   "n": 64,
+   "frac": 0.5,
+   "series": "representation search (measured work)",
+   "median_work": 252807595.0,
+   "log2_over_n": 0.43614788383733677
+  },
+  {
+   "n": 64,
+   "frac": 0.3,
+   "series": "representation search (measured work)",
+   "median_work": 189438477.0,
+   "log2_over_n": 0.42964303354073324
+  },
+  {
+   "n": 64,
+   "frac": 0.2,
+   "series": "representation search (measured work)",
+   "median_work": 59284441.0,
+   "log2_over_n": 0.40345547169141077
+  },
+  {
+   "n": 64,
+   "frac": 0.1,
+   "series": "representation search (measured work)",
+   "median_work": 57780.0,
+   "log2_over_n": 0.24716066536643716
+  },
+  {
+   "n": 64,
+   "frac": 0.05,
+   "series": "representation search (measured work)",
+   "median_work": 4814.0,
+   "log2_over_n": 0.191140944163664
+  },
+  {
+   "n": 64,
+   "frac": 0.5,
+   "series": "weight-aware MITM (exact list count)",
+   "median_work": 8589934592.0,
+   "log2_over_n": 0.515625
+  },
+  {
+   "n": 64,
+   "frac": 0.3,
+   "series": "weight-aware MITM (exact list count)",
+   "median_work": 7665111526.0,
+   "log2_over_n": 0.5130571818277735
+  },
+  {
+   "n": 64,
+   "frac": 0.2,
+   "series": "weight-aware MITM (exact list count)",
+   "median_work": 1619570266.0,
+   "log2_over_n": 0.47801506118191345
+  },
+  {
+   "n": 64,
+   "frac": 0.1,
+   "series": "weight-aware MITM (exact list count)",
+   "median_work": 2298034.0,
+   "log2_over_n": 0.3301870111329333
+  },
+  {
+   "n": 64,
+   "frac": 0.05,
+   "series": "weight-aware MITM (exact list count)",
+   "median_work": 10978.0,
+   "log2_over_n": 0.20972386912460247
+  },
+  {
+   "n": 64,
+   "frac": 0.5,
+   "series": "fix 1: exclusion guess + representations",
+   "median_work": 37912764.0,
+   "log2_over_n": 0.39337781723581816
+  },
+  {
+   "n": 64,
+   "frac": 0.3,
+   "series": "fix 1: exclusion guess + representations",
+   "median_work": 29177838.0,
+   "log2_over_n": 0.3874745258058081
+  },
+  {
+   "n": 64,
+   "frac": 0.2,
+   "series": "fix 1: exclusion guess + representations",
+   "median_work": 2483481.0,
+   "log2_over_n": 0.33193644185513166
+  },
+  {
+   "n": 64,
+   "frac": 0.1,
+   "series": "fix 1: exclusion guess + representations",
+   "median_work": 33133.0,
+   "log2_over_n": 0.2346247065079411
+  },
+  {
+   "n": 64,
+   "frac": 0.05,
+   "series": "fix 1: exclusion guess + representations",
+   "median_work": 1204.0,
+   "log2_over_n": 0.15990030744937034
+  },
+  {
+   "n": 64,
+   "frac": 0.2,
+   "series": "fix 2: exclusion guess + dedup_mitm",
+   "median_work": 163239426.0,
+   "log2_over_n": 0.4262877234665193
+  },
+  {
+   "n": 64,
+   "frac": 0.1,
+   "series": "fix 2: exclusion guess + dedup_mitm",
+   "median_work": 1885156.0,
+   "log2_over_n": 0.3257226950520241
+  },
+  {
+   "n": 64,
+   "frac": 0.05,
+   "series": "fix 2: exclusion guess + dedup_mitm",
+   "median_work": 14594.0,
+   "log2_over_n": 0.2161419959128439
+  }
+ ],
+ "task3": [
+  {
+   "solver": "hgj2",
+   "n": 48,
+   "hits": 64,
+   "runs": 800,
+   "rate": 0.08,
+   "rate_lo95": 0.0647693187406179,
+   "chi2": 24.864130434782606,
+   "dof": 19,
+   "reruns_for_1e6_point": 166,
+   "reruns_for_1e6_lo95": 207,
+   "config": {
+    "ms": [
+     0,
+     0
+    ],
+    "ks": [
+     21,
+     6
+    ]
+   },
+   "validation": [
+    {
+     "kind": "planted_yes",
+     "seed": 138000,
+     "result": "YES",
+     "reruns": 18,
+     "p": null,
+     "seconds": 0.6961524929997722
+    },
+    {
+     "kind": "planted_yes",
+     "seed": 138001,
+     "result": "YES",
+     "reruns": 8,
+     "p": null,
+     "seconds": 0.3026574340001389
+    },
+    {
+     "kind": "planted_yes",
+     "seed": 138002,
+     "result": "YES",
+     "reruns": 11,
+     "p": null,
+     "seconds": 0.5203082389998599
+    },
+    {
+     "kind": "planted_yes",
+     "seed": 138003,
+     "result": "YES",
+     "reruns": 11,
+     "p": null,
+     "seconds": 0.5296584890002123
+    },
+    {
+     "kind": "planted_yes",
+     "seed": 138004,
+     "result": "YES",
+     "reruns": 32,
+     "p": null,
+     "seconds": 1.4382394620001833
+    },
+    {
+     "kind": "planted_yes",
+     "seed": 138005,
+     "result": "YES",
+     "reruns": 6,
+     "p": null,
+     "seconds": 0.2586354449999817
+    },
+    {
+     "kind": "planted_yes",
+     "seed": 138006,
+     "result": "YES",
+     "reruns": 2,
+     "p": null,
+     "seconds": 0.08159987499993804
+    },
+    {
+     "kind": "planted_yes",
+     "seed": 138007,
+     "result": "YES",
+     "reruns": 33,
+     "p": null,
+     "seconds": 1.4060381290000805
+    },
+    {
+     "kind": "planted_yes",
+     "seed": 138008,
+     "result": "YES",
+     "reruns": 23,
+     "p": null,
+     "seconds": 0.8466289049997613
+    },
+    {
+     "kind": "planted_yes",
+     "seed": 138009,
+     "result": "YES",
+     "reruns": 24,
+     "p": null,
+     "seconds": 0.8909597709998707
+    },
+    {
+     "kind": "certified_no",
+     "seed": 143001,
+     "target": 2526698800080152,
+     "ss_seconds": 6.805789372000163,
+     "result": "NOT FOUND",
+     "p": 9.553893576970234e-07,
+     "message": "NOT FOUND after 207 independent reruns, miss probability < 9.55e-07 (95% confidence on the measured per-run rate; valid only for random density-1 planted instances like the measured ones; this is not a proof of NO -- only ss.py proves NO)",
+     "seconds": 8.465596270999868
+    },
+    {
+     "kind": "certified_no",
+     "seed": 143002,
+     "target": 3614514404595784,
+     "ss_seconds": 7.146516867000173,
+     "result": "NOT FOUND",
+     "p": 9.553893576970234e-07,
+     "message": "NOT FOUND after 207 independent reruns, miss probability < 9.55e-07 (95% confidence on the measured per-run rate; valid only for random density-1 planted instances like the measured ones; this is not a proof of NO -- only ss.py proves NO)",
+     "seconds": 8.484199692999937
+    },
+    {
+     "kind": "certified_no",
+     "seed": 143004,
+     "target": 4326359537081595,
+     "ss_seconds": 6.214026466999712,
+     "result": "NOT FOUND",
+     "p": 9.553893576970234e-07,
+     "message": "NOT FOUND after 207 independent reruns, miss probability < 9.55e-07 (95% confidence on the measured per-run rate; valid only for random density-1 planted instances like the measured ones; this is not a proof of NO -- only ss.py proves NO)",
+     "seconds": 8.13956512499999
+    }
+   ]
+  },
+  {
+   "solver": "hgj2",
+   "n": 56,
+   "hits": 38,
+   "runs": 600,
+   "rate": 0.06333333333333334,
+   "rate_lo95": 0.04777820591552634,
+   "chi2": 35.849410001873004,
+   "dof": 19,
+   "reruns_for_1e6_point": 212,
+   "reruns_for_1e6_lo95": 283,
+   "config": {
+    "ms": [
+     0,
+     0
+    ],
+    "ks": [
+     25,
+     8
+    ]
+   }
+  },
+  {
+   "solver": "hgj2",
+   "n": 64,
+   "hits": 13,
+   "runs": 200,
+   "rate": 0.065,
+   "rate_lo95": 0.03887271590942315,
+   "chi2": 8.309337721102427,
+   "dof": 9,
+   "reruns_for_1e6_point": 206,
+   "reruns_for_1e6_lo95": 349,
+   "config": {
+    "ms": [
+     0,
+     0
+    ],
+    "ks": [
+     29,
+     10
+    ]
+   }
+  },
+  {
+   "solver": "bcj3",
+   "n": 48,
+   "hits": 49,
+   "runs": 600,
+   "rate": 0.08166666666666667,
+   "rate_lo95": 0.0640091171477038,
+   "chi2": 26.20097040631134,
+   "dof": 19,
+   "reruns_for_1e6_point": 163,
+   "reruns_for_1e6_lo95": 209,
+   "config": {
+    "ms": [
+     1,
+     1,
+     1
+    ],
+    "ks": [
+     29,
+     15,
+     5
+    ]
+   },
+   "validation": [
+    {
+     "kind": "planted_yes",
+     "seed": 138000,
+     "result": "YES",
+     "reruns": 18,
+     "p": null,
+     "seconds": 3.5806478310000784
+    },
+    {
+     "kind": "planted_yes",
+     "seed": 138001,
+     "result": "YES",
+     "reruns": 21,
+     "p": null,
+     "seconds": 3.937753392000104
+    },
+    {
+     "kind": "planted_yes",
+     "seed": 138002,
+     "result": "YES",
+     "reruns": 6,
+     "p": null,
+     "seconds": 1.2188270380001995
+    },
+    {
+     "kind": "planted_yes",
+     "seed": 138003,
+     "result": "YES",
+     "reruns": 11,
+     "p": null,
+     "seconds": 2.207667594999748
+    },
+    {
+     "kind": "planted_yes",
+     "seed": 138004,
+     "result": "YES",
+     "reruns": 22,
+     "p": null,
+     "seconds": 4.460299179999765
+    },
+    {
+     "kind": "planted_yes",
+     "seed": 138005,
+     "result": "YES",
+     "reruns": 54,
+     "p": null,
+     "seconds": 11.345808100999875
+    },
+    {
+     "kind": "planted_yes",
+     "seed": 138006,
+     "result": "YES",
+     "reruns": 9,
+     "p": null,
+     "seconds": 1.7797018729997944
+    },
+    {
+     "kind": "planted_yes",
+     "seed": 138007,
+     "result": "YES",
+     "reruns": 10,
+     "p": null,
+     "seconds": 1.94341304999989
+    },
+    {
+     "kind": "planted_yes",
+     "seed": 138008,
+     "result": "YES",
+     "reruns": 11,
+     "p": null,
+     "seconds": 2.2401071680001223
+    },
+    {
+     "kind": "planted_yes",
+     "seed": 138009,
+     "result": "YES",
+     "reruns": 14,
+     "p": null,
+     "seconds": 3.0409182869998403
+    },
+    {
+     "kind": "certified_no",
+     "seed": 143001,
+     "target": 2526698800080152,
+     "ss_seconds": 5.541179284000009,
+     "result": "NOT FOUND",
+     "p": 9.903033696885932e-07,
+     "message": "NOT FOUND after 209 independent reruns, miss probability < 9.90e-07 (95% confidence on the measured per-run rate; valid only for random density-1 planted instances like the measured ones; this is not a proof of NO -- only ss.py proves NO)",
+     "seconds": 43.543822441999964
+    },
+    {
+     "kind": "certified_no",
+     "seed": 143002,
+     "target": 3614514404595784,
+     "ss_seconds": 6.20702569399964,
+     "result": "NOT FOUND",
+     "p": 9.903033696885932e-07,
+     "message": "NOT FOUND after 209 independent reruns, miss probability < 9.90e-07 (95% confidence on the measured per-run rate; valid only for random density-1 planted instances like the measured ones; this is not a proof of NO -- only ss.py proves NO)",
+     "seconds": 44.48649942899965
+    },
+    {
+     "kind": "certified_no",
+     "seed": 143004,
+     "target": 4326359537081595,
+     "ss_seconds": 5.36027035699999,
+     "result": "NOT FOUND",
+     "p": 9.903033696885932e-07,
+     "message": "NOT FOUND after 209 independent reruns, miss probability < 9.90e-07 (95% confidence on the measured per-run rate; valid only for random density-1 planted instances like the measured ones; this is not a proof of NO -- only ss.py proves NO)",
+     "seconds": 41.84615536299998
+    }
+   ]
+  },
+  {
+   "solver": "bcj3",
+   "n": 56,
+   "hits": 8,
+   "runs": 200,
+   "rate": 0.04,
+   "rate_lo95": 0.02005675958950975,
+   "chi2": 9.895833333333334,
+   "dof": 9,
+   "reruns_for_1e6_point": 339,
+   "reruns_for_1e6_lo95": 682,
+   "config": {
+    "ms": [
+     1,
+     1,
+     1
+    ],
+    "ks": [
+     33,
+     17,
+     6
+    ]
+   }
   }
  ]
 }

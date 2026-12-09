@@ -1,0 +1,830 @@
+[
+ {
+  "solver": "hgj2",
+  "n": 48,
+  "instances": [
+   {
+    "seed": 98000,
+    "runs": 40,
+    "hits": 1,
+    "seconds": 1.9332747460011888
+   },
+   {
+    "seed": 98001,
+    "runs": 40,
+    "hits": 1,
+    "seconds": 1.8035345480006981
+   },
+   {
+    "seed": 98002,
+    "runs": 40,
+    "hits": 2,
+    "seconds": 1.67699294799786
+   },
+   {
+    "seed": 98003,
+    "runs": 40,
+    "hits": 5,
+    "seconds": 1.7534141600031035
+   },
+   {
+    "seed": 98004,
+    "runs": 40,
+    "hits": 2,
+    "seconds": 1.7793754939989412
+   },
+   {
+    "seed": 98005,
+    "runs": 40,
+    "hits": 5,
+    "seconds": 1.7456365770008233
+   },
+   {
+    "seed": 98006,
+    "runs": 40,
+    "hits": 2,
+    "seconds": 1.7864221260015256
+   },
+   {
+    "seed": 98007,
+    "runs": 40,
+    "hits": 4,
+    "seconds": 1.7631691339984172
+   },
+   {
+    "seed": 98008,
+    "runs": 40,
+    "hits": 3,
+    "seconds": 1.8347730370014688
+   },
+   {
+    "seed": 98009,
+    "runs": 40,
+    "hits": 5,
+    "seconds": 2.1039371240003675
+   },
+   {
+    "seed": 98010,
+    "runs": 40,
+    "hits": 9,
+    "seconds": 1.8018363549990681
+   },
+   {
+    "seed": 98011,
+    "runs": 40,
+    "hits": 1,
+    "seconds": 1.9548060500005704
+   },
+   {
+    "seed": 98012,
+    "runs": 40,
+    "hits": 3,
+    "seconds": 1.9489306060017952
+   },
+   {
+    "seed": 98013,
+    "runs": 40,
+    "hits": 3,
+    "seconds": 2.0272191410012965
+   },
+   {
+    "seed": 98014,
+    "runs": 40,
+    "hits": 3,
+    "seconds": 1.8048427879971314
+   },
+   {
+    "seed": 98015,
+    "runs": 40,
+    "hits": 1,
+    "seconds": 1.8742084300006354
+   },
+   {
+    "seed": 98016,
+    "runs": 40,
+    "hits": 2,
+    "seconds": 1.9056522990003941
+   },
+   {
+    "seed": 98017,
+    "runs": 40,
+    "hits": 5,
+    "seconds": 2.1444472280004447
+   },
+   {
+    "seed": 98018,
+    "runs": 40,
+    "hits": 3,
+    "seconds": 2.2061134429995946
+   },
+   {
+    "seed": 98019,
+    "runs": 40,
+    "hits": 4,
+    "seconds": 1.6473716339983184
+   }
+  ],
+  "hits": 64,
+  "runs": 800,
+  "rate": 0.08,
+  "rate_lo95": 0.0647693187406179,
+  "chi2": 24.864130434782606,
+  "dof": 19,
+  "reruns_for_1e6_point": 166,
+  "reruns_for_1e6_lo95": 207,
+  "config": {
+   "ms": [
+    0,
+    0
+   ],
+   "ks": [
+    21,
+    6
+   ]
+  },
+  "validation": [
+   {
+    "kind": "planted_yes",
+    "seed": 138000,
+    "result": "YES",
+    "reruns": 18,
+    "p": null,
+    "seconds": 0.6961524929997722
+   },
+   {
+    "kind": "planted_yes",
+    "seed": 138001,
+    "result": "YES",
+    "reruns": 8,
+    "p": null,
+    "seconds": 0.3026574340001389
+   },
+   {
+    "kind": "planted_yes",
+    "seed": 138002,
+    "result": "YES",
+    "reruns": 11,
+    "p": null,
+    "seconds": 0.5203082389998599
+   },
+   {
+    "kind": "planted_yes",
+    "seed": 138003,
+    "result": "YES",
+    "reruns": 11,
+    "p": null,
+    "seconds": 0.5296584890002123
+   },
+   {
+    "kind": "planted_yes",
+    "seed": 138004,
+    "result": "YES",
+    "reruns": 32,
+    "p": null,
+    "seconds": 1.4382394620001833
+   },
+   {
+    "kind": "planted_yes",
+    "seed": 138005,
+    "result": "YES",
+    "reruns": 6,
+    "p": null,
+    "seconds": 0.2586354449999817
+   },
+   {
+    "kind": "planted_yes",
+    "seed": 138006,
+    "result": "YES",
+    "reruns": 2,
+    "p": null,
+    "seconds": 0.08159987499993804
+   },
+   {
+    "kind": "planted_yes",
+    "seed": 138007,
+    "result": "YES",
+    "reruns": 33,
+    "p": null,
+    "seconds": 1.4060381290000805
+   },
+   {
+    "kind": "planted_yes",
+    "seed": 138008,
+    "result": "YES",
+    "reruns": 23,
+    "p": null,
+    "seconds": 0.8466289049997613
+   },
+   {
+    "kind": "planted_yes",
+    "seed": 138009,
+    "result": "YES",
+    "reruns": 24,
+    "p": null,
+    "seconds": 0.8909597709998707
+   },
+   {
+    "kind": "certified_no",
+    "seed": 143001,
+    "target": 2526698800080152,
+    "ss_seconds": 6.805789372000163,
+    "result": "NOT FOUND",
+    "p": 9.553893576970234e-07,
+    "message": "NOT FOUND after 207 independent reruns, miss probability < 9.55e-07 (95% confidence on the measured per-run rate; valid only for random density-1 planted instances like the measured ones; this is not a proof of NO -- only ss.py proves NO)",
+    "seconds": 8.465596270999868
+   },
+   {
+    "kind": "certified_no",
+    "seed": 143002,
+    "target": 3614514404595784,
+    "ss_seconds": 7.146516867000173,
+    "result": "NOT FOUND",
+    "p": 9.553893576970234e-07,
+    "message": "NOT FOUND after 207 independent reruns, miss probability < 9.55e-07 (95% confidence on the measured per-run rate; valid only for random density-1 planted instances like the measured ones; this is not a proof of NO -- only ss.py proves NO)",
+    "seconds": 8.484199692999937
+   },
+   {
+    "kind": "certified_no",
+    "seed": 143004,
+    "target": 4326359537081595,
+    "ss_seconds": 6.214026466999712,
+    "result": "NOT FOUND",
+    "p": 9.553893576970234e-07,
+    "message": "NOT FOUND after 207 independent reruns, miss probability < 9.55e-07 (95% confidence on the measured per-run rate; valid only for random density-1 planted instances like the measured ones; this is not a proof of NO -- only ss.py proves NO)",
+    "seconds": 8.13956512499999
+   }
+  ]
+ },
+ {
+  "solver": "hgj2",
+  "n": 56,
+  "instances": [
+   {
+    "seed": 106000,
+    "runs": 30,
+    "hits": 2,
+    "seconds": 6.345361403001334
+   },
+   {
+    "seed": 106001,
+    "runs": 30,
+    "hits": 7,
+    "seconds": 6.007303635998596
+   },
+   {
+    "seed": 106002,
+    "runs": 30,
+    "hits": 0,
+    "seconds": 6.250893490998351
+   },
+   {
+    "seed": 106003,
+    "runs": 30,
+    "hits": 2,
+    "seconds": 6.695211515999745
+   },
+   {
+    "seed": 106004,
+    "runs": 30,
+    "hits": 1,
+    "seconds": 6.674643569997897
+   },
+   {
+    "seed": 106005,
+    "runs": 30,
+    "hits": 2,
+    "seconds": 6.7548329710011785
+   },
+   {
+    "seed": 106006,
+    "runs": 30,
+    "hits": 2,
+    "seconds": 6.534570514998904
+   },
+   {
+    "seed": 106007,
+    "runs": 30,
+    "hits": 3,
+    "seconds": 6.3072171779999735
+   },
+   {
+    "seed": 106008,
+    "runs": 30,
+    "hits": 4,
+    "seconds": 6.410239927999555
+   },
+   {
+    "seed": 106009,
+    "runs": 30,
+    "hits": 1,
+    "seconds": 5.84651161399961
+   },
+   {
+    "seed": 106010,
+    "runs": 30,
+    "hits": 2,
+    "seconds": 6.0410631779982396
+   },
+   {
+    "seed": 106011,
+    "runs": 30,
+    "hits": 0,
+    "seconds": 6.291498185002638
+   },
+   {
+    "seed": 106012,
+    "runs": 30,
+    "hits": 2,
+    "seconds": 5.991088094999668
+   },
+   {
+    "seed": 106013,
+    "runs": 30,
+    "hits": 0,
+    "seconds": 6.147274252999068
+   },
+   {
+    "seed": 106014,
+    "runs": 30,
+    "hits": 1,
+    "seconds": 5.850612016000014
+   },
+   {
+    "seed": 106015,
+    "runs": 30,
+    "hits": 5,
+    "seconds": 5.681866079000429
+   },
+   {
+    "seed": 106016,
+    "runs": 30,
+    "hits": 0,
+    "seconds": 5.739758752999478
+   },
+   {
+    "seed": 106017,
+    "runs": 30,
+    "hits": 1,
+    "seconds": 5.795294621001176
+   },
+   {
+    "seed": 106018,
+    "runs": 30,
+    "hits": 0,
+    "seconds": 6.084506503998455
+   },
+   {
+    "seed": 106019,
+    "runs": 30,
+    "hits": 3,
+    "seconds": 5.650276356998347
+   }
+  ],
+  "hits": 38,
+  "runs": 600,
+  "rate": 0.06333333333333334,
+  "rate_lo95": 0.04777820591552634,
+  "chi2": 35.849410001873004,
+  "dof": 19,
+  "reruns_for_1e6_point": 212,
+  "reruns_for_1e6_lo95": 283,
+  "config": {
+   "ms": [
+    0,
+    0
+   ],
+   "ks": [
+    25,
+    8
+   ]
+  }
+ },
+ {
+  "solver": "hgj2",
+  "n": 64,
+  "instances": [
+   {
+    "seed": 114000,
+    "runs": 20,
+    "hits": 3,
+    "seconds": 25.08475886600081
+   },
+   {
+    "seed": 114001,
+    "runs": 20,
+    "hits": 0,
+    "seconds": 24.823632524000004
+   },
+   {
+    "seed": 114002,
+    "runs": 20,
+    "hits": 0,
+    "seconds": 23.978248679000444
+   },
+   {
+    "seed": 114003,
+    "runs": 20,
+    "hits": 1,
+    "seconds": 24.28416252000079
+   },
+   {
+    "seed": 114004,
+    "runs": 20,
+    "hits": 1,
+    "seconds": 23.83273097900019
+   },
+   {
+    "seed": 114005,
+    "runs": 20,
+    "hits": 2,
+    "seconds": 25.215373995999926
+   },
+   {
+    "seed": 114006,
+    "runs": 20,
+    "hits": 1,
+    "seconds": 24.72222891100091
+   },
+   {
+    "seed": 114007,
+    "runs": 20,
+    "hits": 1,
+    "seconds": 24.50916743100015
+   },
+   {
+    "seed": 114008,
+    "runs": 20,
+    "hits": 1,
+    "seconds": 24.399527911000405
+   },
+   {
+    "seed": 114009,
+    "runs": 20,
+    "hits": 3,
+    "seconds": 24.016181677999157
+   }
+  ],
+  "hits": 13,
+  "runs": 200,
+  "rate": 0.065,
+  "rate_lo95": 0.03887271590942315,
+  "chi2": 8.309337721102427,
+  "dof": 9,
+  "reruns_for_1e6_point": 206,
+  "reruns_for_1e6_lo95": 349,
+  "config": {
+   "ms": [
+    0,
+    0
+   ],
+   "ks": [
+    29,
+    10
+   ]
+  }
+ },
+ {
+  "solver": "bcj3",
+  "n": 48,
+  "instances": [
+   {
+    "seed": 98000,
+    "runs": 30,
+    "hits": 2,
+    "seconds": 6.179728699999487
+   },
+   {
+    "seed": 98001,
+    "runs": 30,
+    "hits": 1,
+    "seconds": 5.843447183998251
+   },
+   {
+    "seed": 98002,
+    "runs": 30,
+    "hits": 0,
+    "seconds": 6.269369491998532
+   },
+   {
+    "seed": 98003,
+    "runs": 30,
+    "hits": 2,
+    "seconds": 5.948323028999312
+   },
+   {
+    "seed": 98004,
+    "runs": 30,
+    "hits": 1,
+    "seconds": 6.030009713998879
+   },
+   {
+    "seed": 98005,
+    "runs": 30,
+    "hits": 2,
+    "seconds": 6.432780064000781
+   },
+   {
+    "seed": 98006,
+    "runs": 30,
+    "hits": 2,
+    "seconds": 6.2295078160009325
+   },
+   {
+    "seed": 98007,
+    "runs": 30,
+    "hits": 5,
+    "seconds": 6.803327686999637
+   },
+   {
+    "seed": 98008,
+    "runs": 30,
+    "hits": 4,
+    "seconds": 6.141267563999463
+   },
+   {
+    "seed": 98009,
+    "runs": 30,
+    "hits": 4,
+    "seconds": 6.588178146000246
+   },
+   {
+    "seed": 98010,
+    "runs": 30,
+    "hits": 6,
+    "seconds": 6.2659278460005225
+   },
+   {
+    "seed": 98011,
+    "runs": 30,
+    "hits": 0,
+    "seconds": 6.3090715349990205
+   },
+   {
+    "seed": 98012,
+    "runs": 30,
+    "hits": 2,
+    "seconds": 5.971716298999127
+   },
+   {
+    "seed": 98013,
+    "runs": 30,
+    "hits": 2,
+    "seconds": 6.903074489000119
+   },
+   {
+    "seed": 98014,
+    "runs": 30,
+    "hits": 4,
+    "seconds": 6.5664550690003125
+   },
+   {
+    "seed": 98015,
+    "runs": 30,
+    "hits": 1,
+    "seconds": 6.472098217001985
+   },
+   {
+    "seed": 98016,
+    "runs": 30,
+    "hits": 3,
+    "seconds": 6.410715979998258
+   },
+   {
+    "seed": 98017,
+    "runs": 30,
+    "hits": 3,
+    "seconds": 6.650871341998936
+   },
+   {
+    "seed": 98018,
+    "runs": 30,
+    "hits": 5,
+    "seconds": 6.716839030999836
+   },
+   {
+    "seed": 98019,
+    "runs": 30,
+    "hits": 0,
+    "seconds": 6.102903813998637
+   }
+  ],
+  "hits": 49,
+  "runs": 600,
+  "rate": 0.08166666666666667,
+  "rate_lo95": 0.0640091171477038,
+  "chi2": 26.20097040631134,
+  "dof": 19,
+  "reruns_for_1e6_point": 163,
+  "reruns_for_1e6_lo95": 209,
+  "config": {
+   "ms": [
+    1,
+    1,
+    1
+   ],
+   "ks": [
+    29,
+    15,
+    5
+   ]
+  },
+  "validation": [
+   {
+    "kind": "planted_yes",
+    "seed": 138000,
+    "result": "YES",
+    "reruns": 18,
+    "p": null,
+    "seconds": 3.5806478310000784
+   },
+   {
+    "kind": "planted_yes",
+    "seed": 138001,
+    "result": "YES",
+    "reruns": 21,
+    "p": null,
+    "seconds": 3.937753392000104
+   },
+   {
+    "kind": "planted_yes",
+    "seed": 138002,
+    "result": "YES",
+    "reruns": 6,
+    "p": null,
+    "seconds": 1.2188270380001995
+   },
+   {
+    "kind": "planted_yes",
+    "seed": 138003,
+    "result": "YES",
+    "reruns": 11,
+    "p": null,
+    "seconds": 2.207667594999748
+   },
+   {
+    "kind": "planted_yes",
+    "seed": 138004,
+    "result": "YES",
+    "reruns": 22,
+    "p": null,
+    "seconds": 4.460299179999765
+   },
+   {
+    "kind": "planted_yes",
+    "seed": 138005,
+    "result": "YES",
+    "reruns": 54,
+    "p": null,
+    "seconds": 11.345808100999875
+   },
+   {
+    "kind": "planted_yes",
+    "seed": 138006,
+    "result": "YES",
+    "reruns": 9,
+    "p": null,
+    "seconds": 1.7797018729997944
+   },
+   {
+    "kind": "planted_yes",
+    "seed": 138007,
+    "result": "YES",
+    "reruns": 10,
+    "p": null,
+    "seconds": 1.94341304999989
+   },
+   {
+    "kind": "planted_yes",
+    "seed": 138008,
+    "result": "YES",
+    "reruns": 11,
+    "p": null,
+    "seconds": 2.2401071680001223
+   },
+   {
+    "kind": "planted_yes",
+    "seed": 138009,
+    "result": "YES",
+    "reruns": 14,
+    "p": null,
+    "seconds": 3.0409182869998403
+   },
+   {
+    "kind": "certified_no",
+    "seed": 143001,
+    "target": 2526698800080152,
+    "ss_seconds": 5.541179284000009,
+    "result": "NOT FOUND",
+    "p": 9.903033696885932e-07,
+    "message": "NOT FOUND after 209 independent reruns, miss probability < 9.90e-07 (95% confidence on the measured per-run rate; valid only for random density-1 planted instances like the measured ones; this is not a proof of NO -- only ss.py proves NO)",
+    "seconds": 43.543822441999964
+   },
+   {
+    "kind": "certified_no",
+    "seed": 143002,
+    "target": 3614514404595784,
+    "ss_seconds": 6.20702569399964,
+    "result": "NOT FOUND",
+    "p": 9.903033696885932e-07,
+    "message": "NOT FOUND after 209 independent reruns, miss probability < 9.90e-07 (95% confidence on the measured per-run rate; valid only for random density-1 planted instances like the measured ones; this is not a proof of NO -- only ss.py proves NO)",
+    "seconds": 44.48649942899965
+   },
+   {
+    "kind": "certified_no",
+    "seed": 143004,
+    "target": 4326359537081595,
+    "ss_seconds": 5.36027035699999,
+    "result": "NOT FOUND",
+    "p": 9.903033696885932e-07,
+    "message": "NOT FOUND after 209 independent reruns, miss probability < 9.90e-07 (95% confidence on the measured per-run rate; valid only for random density-1 planted instances like the measured ones; this is not a proof of NO -- only ss.py proves NO)",
+    "seconds": 41.84615536299998
+   }
+  ]
+ },
+ {
+  "solver": "bcj3",
+  "n": 56,
+  "instances": [
+   {
+    "seed": 106000,
+    "runs": 20,
+    "hits": 0,
+    "seconds": 23.60253984899873
+   },
+   {
+    "seed": 106001,
+    "runs": 20,
+    "hits": 1,
+    "seconds": 23.789139302998592
+   },
+   {
+    "seed": 106002,
+    "runs": 20,
+    "hits": 1,
+    "seconds": 25.38670958000057
+   },
+   {
+    "seed": 106003,
+    "runs": 20,
+    "hits": 0,
+    "seconds": 24.94844151300049
+   },
+   {
+    "seed": 106004,
+    "runs": 20,
+    "hits": 0,
+    "seconds": 24.74154006400022
+   },
+   {
+    "seed": 106005,
+    "runs": 20,
+    "hits": 3,
+    "seconds": 23.689987513999768
+   },
+   {
+    "seed": 106006,
+    "runs": 20,
+    "hits": 1,
+    "seconds": 24.1006921480016
+   },
+   {
+    "seed": 106007,
+    "runs": 20,
+    "hits": 0,
+    "seconds": 25.0436581569993
+   },
+   {
+    "seed": 106008,
+    "runs": 20,
+    "hits": 1,
+    "seconds": 24.783210380998753
+   },
+   {
+    "seed": 106009,
+    "runs": 20,
+    "hits": 1,
+    "seconds": 23.97486639500039
+   }
+  ],
+  "hits": 8,
+  "runs": 200,
+  "rate": 0.04,
+  "rate_lo95": 0.02005675958950975,
+  "chi2": 9.895833333333334,
+  "dof": 9,
+  "reruns_for_1e6_point": 339,
+  "reruns_for_1e6_lo95": 682,
+  "config": {
+   "ms": [
+    1,
+    1,
+    1
+   ],
+   "ks": [
+    33,
+    17,
+    6
+   ]
+  }
+ }
+]

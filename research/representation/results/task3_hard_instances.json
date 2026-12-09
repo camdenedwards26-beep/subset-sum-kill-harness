@@ -1,0 +1,12 @@
+[
+ {
+  "seed": 106002,
+  "first_hits": 0,
+  "first_runs": 30,
+  "more_hits": 11,
+  "more_runs": 200,
+  "rate": 0.055,
+  "rate_lo95": 0.031146858789654452,
+  "control": false
+ }
+]

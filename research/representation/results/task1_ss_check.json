@@ -1,0 +1,42 @@
+[
+ {
+  "n": 48,
+  "seed": 48000,
+  "solver": "ss.ss_mod",
+  "status": "ok",
+  "result": "yes",
+  "witness_ok": true,
+  "time_s": 4.947036670999751,
+  "peak_kb": 470136
+ },
+ {
+  "n": 48,
+  "seed": 48001,
+  "solver": "ss.ss_mod",
+  "status": "ok",
+  "result": "yes",
+  "witness_ok": true,
+  "time_s": 1.7071566710001207,
+  "peak_kb": 469572
+ },
+ {
+  "n": 48,
+  "seed": 48002,
+  "solver": "ss.ss_mod",
+  "status": "ok",
+  "result": "yes",
+  "witness_ok": true,
+  "time_s": 5.149935544000073,
+  "peak_kb": 469324
+ },
+ {
+  "n": 56,
+  "seed": 56000,
+  "solver": "ss.ss_mod",
+  "status": "ok",
+  "result": "yes",
+  "witness_ok": true,
+  "time_s": 1.6086606300000312,
+  "peak_kb": 482592
+ }
+]
