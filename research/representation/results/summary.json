@@ -52,20 +52,32 @@
     },
     {
      "n": 80,
-     "runs": 2,
-     "success": 2,
-     "median_s": 1161.053320284,
-     "mean_s": 1161.053320284,
+     "runs": 5,
+     "success": 4,
+     "median_s": 1120.4588789149998,
+     "mean_s": 997.0669063804,
      "peak_mb": 7673.8359375,
-     "median_iters": 20.5,
-     "time_per_iter": 56.63674733092682,
-     "time_per_success": 1161.053320284,
-     "success_per_iter": 0.04878048780487805
+     "median_iters": 20.0,
+     "time_per_iter": 55.39260591002221,
+     "time_per_success": 1246.3336329754998,
+     "success_per_iter": 0.044444444444444446
+    },
+    {
+     "n": 88,
+     "runs": 1,
+     "success": 0,
+     "median_s": 1800.1483683879987,
+     "mean_s": 1800.1483683879987,
+     "peak_mb": 2873.0,
+     "median_iters": 705.0,
+     "time_per_iter": 2.553401940975885,
+     "time_per_success": null,
+     "success_per_iter": 0.0
     }
    ],
-   "time_exponent": 0.3356416212283749,
-   "time_exponent_n56plus": 0.3544320811984402,
-   "per_iteration_exponent": 0.3374916185997372,
+   "time_exponent": 0.3381980234580147,
+   "time_exponent_n56plus": 0.3582666845428999,
+   "per_iteration_exponent": 0.33669049353658725,
    "memory_exponent": 0.2847362179589868
   },
   "hgj3": {
@@ -121,7 +133,7 @@
    ],
    "time_exponent": 0.3375647518279742,
    "time_exponent_n56plus": null,
-   "per_iteration_exponent": 0.1875866403593913,
+   "per_iteration_exponent": 0.37072192162164785,
    "memory_exponent": 0.3167060403359337
   },
   "bcj3": {
@@ -173,6 +185,18 @@
      "time_per_iter": 20.884567529432925,
      "time_per_success": 685.0138149654,
      "success_per_iter": 0.03048780487804878
+    },
+    {
+     "n": 80,
+     "runs": 1,
+     "success": 0,
+     "median_s": 1800.1097304550003,
+     "mean_s": 1800.1097304550003,
+     "peak_mb": 3156.09765625,
+     "median_iters": 230.0,
+     "time_per_iter": 7.826564045456523,
+     "time_per_success": null,
+     "success_per_iter": 0.0
     }
    ],
    "time_exponent": 0.3198926438472,

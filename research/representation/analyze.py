@@ -35,12 +35,14 @@ def task1(summary):
         fitted = fit([t['n'] for t in full], [t['time_per_success'] for t in full]) if len(full) >= 3 else (None, None)
         hi = [t for t in full if t['n'] >= 56]
         fit_hi = fit([t['n'] for t in hi], [t['time_per_success'] for t in hi]) if len(hi) >= 3 else (None, None)
-        it_fit = fit([t['n'] for t in tab], [t['time_per_iter'] for t in tab]) if len(tab) >= 3 else (None, None)
+        it_fit = fit([t['n'] for t in full], [t['time_per_iter'] for t in full]) if len(full) >= 3 else (None, None)
         mem = fit([t['n'] for t in full], [t['peak_mb'] for t in full]) if len(full) >= 3 else (None, None)
         out[name] = dict(table=tab, time_exponent=fitted[0], time_exponent_n56plus=fit_hi[0], per_iteration_exponent=it_fit[0], memory_exponent=mem[0])
         for r in rows:
-            ax.scatter(r['n'] + (k - 1) * 0.6, r['time_s'], s=14, color=SERIES[k], alpha=0.45, linewidths=0,
-                       marker='o' if r['result'] == 'YES' else 'x')
+            if r['result'] == 'YES':
+                ax.scatter(r['n'] + (k - 1) * 0.6, r['time_s'], s=14, color=SERIES[k], alpha=0.45, linewidths=0)
+            else:
+                ax.scatter(r['n'] + (k - 1) * 0.6, r['time_s'], s=40, color=SERIES[k], marker='x', linewidths=1.5)
         ax.plot([t['n'] + (k - 1) * 0.6 for t in full], [t['time_per_success'] for t in full], color=SERIES[k], marker='o',
                 label=f"{LABEL[name]}: fitted 2^{fitted[0]:.3f}n" if fitted[0] else LABEL[name])
     if out:
@@ -50,7 +52,8 @@ def task1(summary):
             ax.plot(xs, y0 * 2 ** (0.291 * (xs - n0)), color=TEXT2, ls='--', lw=1.2, label='published BCJ slope 2^0.291n (anchored at n=48)')
             ax.plot(xs, y0 * 2 ** (0.337 * (xs - n0)), color=TEXT2, ls=':', lw=1.2, label='published HGJ slope 2^0.337n')
     ax.set_yscale('log'); ax.set_xlabel('n (n-bit numbers, planted weight n/2)'); ax.set_ylabel('seconds (dots: each instance; line: total time / successes)')
-    ax.set_title('Task 1: representation search, time to a verified witness', loc='left'); ax.legend(fontsize=8)
+    ax.text(46, 2e4, 'x = NOT FOUND at the 1800 s cap. At n=72 (3 levels, {0,1}), n=80 (BCJ) and\nn=88 (HGJ) every try hit the 2^26-entry list cap (memory limit).', fontsize=7.5, color=TEXT2, ha='left', va='bottom')
+    ax.set_title('Task 1: representation search, time to a verified witness', loc='left'); ax.legend(fontsize=8, loc='lower right')
     fig.savefig(f'{CHARTS}/task1_size_record.png'); plt.close(fig)
     summary['task1'] = out
 
@@ -91,7 +94,7 @@ def task2(summary):
 def task3(summary):
     rows = load_json('task3_confidence.json'); plt = setup()
     fig, ax = plt.subplots(figsize=(7.5, 4.2)); out = []
-    r_axis = np.arange(0, 200)
+    r_axis = np.arange(0, 720)
     for k, r in enumerate(rows):
         lab = f"{r['solver']} n={r['n']}: rate {r['rate']:.2f} (95% lo {r['rate_lo95']:.2f}) -> {r['reruns_for_1e6_lo95']} reruns"
         ax.plot(r_axis, np.log10((1 - r['rate_lo95']) ** r_axis), color=SERIES[k], label=lab)

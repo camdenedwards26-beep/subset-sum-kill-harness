@@ -1482,5 +1482,33 @@
    77,
    78
   ]
+ },
+ {
+  "solver": "hgj2",
+  "n": 88,
+  "seed": 88000,
+  "instance": "common.planted(n, n, n//2, seed)",
+  "ms": [
+   0,
+   0
+  ],
+  "ks": [
+   40,
+   15
+  ],
+  "D": 2,
+  "result": "NOT FOUND",
+  "time_s": 1800.1483683879987,
+  "peak_kb": 2941952,
+  "iters": 705,
+  "overflow_iters": 704,
+  "model_cost_log2": 32.16222940694245,
+  "max_lists": {
+   "base": 7059052,
+   "L1": 0,
+   "L2": 0,
+   "L3": 0
+  },
+  "witness": null
  }
 ]

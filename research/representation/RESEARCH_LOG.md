@@ -17,7 +17,7 @@ Nothing here bears on P vs NP. Every algorithm is exponential time. The represen
 | `dedup.py` | Task 0 `dedup_mitm` (exact) |
 | `rep3.c`, `bcj.py`, `params.py` | Tasks 1–3: D-level representation engine in C, Python driver with exact witness re-check, integer parameter and cost model |
 | `confidence.py` | Task 3: Clopper–Pearson bound, rerun count, `confident_search` (never answers NO) |
-| `task0.py` `task1.py` `task1_ss.py` `task2.py` `task2_forced.py` `task3.py` `task3_hard.py` | experiment drivers; each writes `results/<name>.json` |
+| `task0.py` `task1.py` `task1_ss.py` `task2.py` `task2_forced.py` `task3.py` `task3_hard.py` `tune.py` | experiment drivers; each writes `results/<name>.json` |
 | `analyze.py` | fits, `results/summary.json`, charts `charts/task{1,2,3}_*.png` (Task 0's chart is drawn by `task0.py`) |
 | `tests/` | `pytest research/representation/tests` (dedup vs exact.py/ss.py/brute force; engine soundness) |
 
@@ -73,7 +73,44 @@ Every run records its seed (instances come from `common.planted(n, bits, w, seed
 
 **MEASURED (model check).** With asymptotic BCJ weights (α, β, γ) = (0.0267, 0.0168, 0.0029), the cost model in `params.py` gives log2(cost)/n = 0.329, 0.314, 0.305 at n = 240, 480, 960. With {0,1} only it gives about 0.34. So the model reproduces the published ordering (BCJ 0.291 < HGJ 0.337) and approaches it slowly. At n ≤ 96 its integer optimum often has no −1 entries at all: the BCJ gain is an asymptotic effect.
 
-TASK1_TABLE
+**MEASURED (5 planted instances per n; cap 1800 s per instance; "time/success" = total time ÷ successes, which counts the cost of failed instances).**
+| config | n | solved | median time | time/success | runs per success | time per run | peak RSS |
+|---|---|---|---|---|---|---|---|
+| hgj2 | 48 | 5/5 | 0.3 s | 0.7 s | 19 | 0.04 s | 14 MB |
+| hgj2 | 56 | 5/5 | 2.6 s | 2.6 s | 14 | 0.18 s | 65 MB |
+| hgj2 | 64 | 5/5 | 9.9 s | 33.2 s | 27 | 1.24 s | 190 MB |
+| hgj2 | 72 | 5/5 | 78.7 s | 130.9 s | 11 | 11.48 s | 1610 MB |
+| hgj2 | 80 | 4/5 | 1120.5 s | 1246.3 s | 22 | 55.39 s | 7674 MB |
+| hgj2 | 88 | 0/1 | 1800.1 s | – | – | 2.55 s | 2873 MB |
+| hgj3 | 48 | 5/5 | 0.5 s | 0.6 s | 5 | 0.11 s | 41 MB |
+| hgj3 | 56 | 5/5 | 5.4 s | 7.7 s | 6 | 1.32 s | 288 MB |
+| hgj3 | 64 | 5/5 | 21.0 s | 24.6 s | 4 | 6.84 s | 1380 MB |
+| hgj3 | 72 | 0/1 | 1800.0 s | – | – | 2.08 s | 2666 MB |
+| bcj3 | 48 | 5/5 | 2.1 s | 2.6 s | 13 | 0.20 s | 45 MB |
+| bcj3 | 56 | 5/5 | 13.3 s | 13.8 s | 12 | 1.19 s | 165 MB |
+| bcj3 | 64 | 5/5 | 35.3 s | 40.1 s | 12 | 3.29 s | 418 MB |
+| bcj3 | 72 | 5/5 | 659.0 s | 685.0 s | 33 | 20.88 s | 2454 MB |
+| bcj3 | 80 | 0/1 | 1800.1 s | – | – | 7.83 s | 3156 MB |
+
+**MEASURED (fitted exponents, least squares on log2; the time fit uses time/success at every n with at least one success).**
+| config | n range | time 2^(b·n) | time, n ≥ 56 | time per run | peak memory |
+|---|---|---|---|---|---|
+| hgj2 | 48–80 | 0.338 | 0.358 | 0.337 | 0.285 |
+| hgj3 | 48–64 | 0.338 | – (fewer than 3 points) | 0.371 | 0.317 |
+| bcj3 | 48–72 | 0.320 | 0.352 | 0.271 | 0.233 |
+
+**MEASURED (size record).** The largest n solved was **n = 80**, by hgj2: 4 of 5 instances. The 5th instance hit the 1800 s cap after 33 runs without overflowing, so it ran out of time. The lists at n = 80 were 5.2M entries (level 1) and 52.9M entries (level 2), with a 7.7 GB peak.
+- n = 88: 704 of 705 hgj2 tries overflowed the 2^26-entry list cap, i.e. memory ran out.
+- bcj3 solved 5 of 5 at n = 72. At n = 80, 229 of 230 tries overflowed (a list passed 2^26 entries).
+- hgj3 solved 5 of 5 at n = 64. At n = 72, 866 of 867 tries overflowed.
+- n = 96 was not reached by any configuration. I stopped each configuration after one instance where every try overflowed, rather than spending 4 × 1800 s more on certain overflows.
+
+**Comparison with the published exponents (MEASURED vs known).**
+- The fitted time exponents are 0.32–0.36: HGJ-style 0.338 (0.358 for n ≥ 56), BCJ-style 0.320 (0.352 for n ≥ 56).
+- These are close to the published HGJ figure 2^0.337n and above the published BCJ figure 2^0.291n.
+- Over n = 48–72, the BCJ-style tree with −1 entries was *slower* than the 2-level {0,1} tree at every n (time per success 2.6 vs 0.7 s at n = 48, 685 vs 131 s at n = 72). It also hit the memory cap sooner.
+- **HYPOTHESIS.** At n ≤ 96 the BCJ advantage is swamped by polynomial factors and by the larger level-2/3 lists that −1 entries create. Our own cost model (above) predicts that the exponent only approaches 0.30 for n in the hundreds. Five instances per n and the 2–3 point fits make these exponents rough: the ± spread is at least ±0.03.
+- Runs per success are 4–6 for hgj3 and 11–33 for hgj2 and bcj3. They are limited by the fixed left/right weight split at the leaves (the solution must split exactly as the leaf weights require) and by the slack in the moduli.
 
 **ss.py cross-check (MEASURED).** `ss.ss_mod` confirmed YES with a verified witness on 3 of the same planted instances at n = 48 (1.7–5.1 s) and 1 at n = 56 (1.6 s). `ss.ss_mod` proves NO on certified-NO n = 48 instances in 5.4–7.1 s (Task 3).
 
@@ -123,7 +160,14 @@ Setup: n ∈ {48, 64}; w = round(f·n) for f ∈ {0.5, 0.3, 0.2, 0.1, 0.05} (w =
 
 A *run* is one independent iteration with a new permutation and new residues. On planted instances (weight n/2, fresh seeds 50000 + 1000n + s) I measured the per-run success rate q and its one-sided 95% Clopper–Pearson lower bound q_lo. After r failed runs, the miss probability is reported as (1 − q_lo)^r.
 
-TASK3_TABLE
+**MEASURED.**
+| config | n | instances × runs | hits | rate q | 95% lower bound | reruns for 1e-6 (point / lower bound) | χ² (dof) |
+|---|---|---|---|---|---|---|---|
+| hgj2 | 48 | 20 × 40 | 64 | 0.080 | 0.065 | 166 / 207 | 24.9 (19) |
+| hgj2 | 56 | 20 × 30 | 38 | 0.063 | 0.048 | 212 / 283 | 35.8 (19) |
+| hgj2 | 64 | 10 × 20 | 13 | 0.065 | 0.039 | 206 / 349 | 8.3 (9) |
+| bcj3 | 48 | 20 × 30 | 49 | 0.082 | 0.064 | 163 / 209 | 26.2 (19) |
+| bcj3 | 56 | 10 × 20 | 8 | 0.040 | 0.020 | 339 / 682 | 9.9 (9) |
 
 **MEASURED (validation at n = 48).** `confident_search` was run with its required number of reruns (207 for `hgj2`, 209 for `bcj3`):
 - On 10 fresh planted YES instances it found a verified witness every time: hgj2 after 2–33 reruns, bcj3 after 6–54.
@@ -145,4 +189,27 @@ TASK3_TABLE
 
 ---
 ## Summary
-SUMMARY
+**What was measured.**
+- *Task 0:* `dedup_mitm` is exact (proof above). It agreed with `exact.py`/`ss.py` on 500/500 random instances, 299 of them with sums ≥ 2^64. At n = 40 it keeps 2^10.4–2^15.8 distinct totals per half on structured families (arithmetic progression, repeated values, crowded small numbers, small-multiplier modular disguise, 3-bit near-repeats). On random density-1 numbers and 10-bit near-repeats it keeps the full 2^19.7–2^20.
+- *Task 1:* a C representation engine (2- and 3-level trees, {0,1} and {−1,0,1}). Every YES carries an exactly verified witness, and failure is NOT FOUND. The largest size solved on 4 cores / 15 GiB was **n = 80** (4 of 5 instances, about 20 min each, 7.7 GB). n = 88 and n = 96 failed on the memory cap. The fitted time exponent is 0.32–0.36 per n; per configuration:
+
+  | config | fitted time exponent |
+  |---|---|
+  | HGJ-style, 2 levels | 0.338 |
+  | BCJ-style, 3 levels | 0.320 |
+  | 3 levels, {0,1} | 0.338 |
+- *Task 2:* the advantage of representation search over weight-aware MITM narrows as the weight falls, as the formula H(ω/2) − ω vs H(ω)/2 predicts. It reverses at n = 48, w = 2. The exclusion guess plus representations gave no consistent saving. The exclusion guess plus `dedup_mitm` was best at the lowest weight for n = 48.
+- *Task 3:* the per-run success rate is about 0.04–0.08 for these configurations. 207–682 reruns reach a miss bound below 1e-6 at 95% confidence. However, the rate varies between instances (χ² test at n = 56: p ≈ 0.01), so a worst-instance bound needs about 2–3 times more reruns. At n = 48 the exact `ss.py` NO proof was cheaper than the 1e-6 statement.
+
+**Against the published exponents.**
+- The asymptotic claims are BCJ 2^0.291n and HGJ 2^0.337n (Becker–Coron–Joux 2011; Howgrave-Graham–Joux 2010).
+- The measured slopes at n = 48–80 (0.32–0.36) match HGJ's figure and do not show BCJ's improvement: our BCJ-style tree was slower than the 2-level {0,1} tree at every measured n.
+- Our cost model, which reproduces the published ordering for large n, attributes this to polynomial factors and to −1 entries inflating the lists. That attribution is a hypothesis; it was not separately tested.
+
+**Known vs new.**
+- *Known:* the representation technique, its exponents, meet-in-the-middle, Schroeppel–Shamir, and the fact that representations gain little at low weight (the formula is standard).
+- *New here, as far as this log goes (an engineering and measurement contribution, not a new algorithm or bound):*
+  - an exact dedup MITM with measured collapse on six structured families, and simple proved bounds explaining each collapse, including the small-multiplier modular disguise;
+  - an integer-parameter cost model and engine that report honest NOT FOUND;
+  - measured per-run success rates showing **instance-dependent** success probability. This matters for any "NOT FOUND, miss probability < p" claim, because a pooled rate overstates confidence on the hardest instances.
+- Nothing here is evidence about P vs NP: every algorithm measured is exponential, and the representation searches are average-case heuristics.
