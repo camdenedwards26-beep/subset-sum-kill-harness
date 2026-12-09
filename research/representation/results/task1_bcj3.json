@@ -1218,5 +1218,35 @@
    70,
    71
   ]
+ },
+ {
+  "solver": "bcj3",
+  "n": 80,
+  "seed": 80000,
+  "instance": "common.planted(n, n, n//2, seed)",
+  "ms": [
+   1,
+   1,
+   1
+  ],
+  "ks": [
+   46,
+   24,
+   9
+  ],
+  "D": 3,
+  "result": "NOT FOUND",
+  "time_s": 1800.1097304550003,
+  "peak_kb": 3231844,
+  "iters": 230,
+  "overflow_iters": 229,
+  "model_cost_log2": 32.71272962324291,
+  "max_lists": {
+   "base": 365560,
+   "L1": 0,
+   "L2": 0,
+   "L3": 7072554
+  },
+  "witness": null
  }
 ]
