@@ -671,5 +671,526 @@
    "predicted_log2": 32.0,
    "skipped": "reduced n > 44"
   }
+ },
+ {
+  "n": 64,
+  "frac": 0.5,
+  "w": 32,
+  "seed": 13722,
+  "instance": "common.planted(n, n, w, seed)",
+  "rep": {
+   "result": "YES",
+   "iters": 20,
+   "work": 252807595,
+   "seconds": 25.764655709999943,
+   "peak_kb": 302988,
+   "ks": [
+    29,
+    10
+   ]
+  },
+  "wmitm": {
+   "result": null,
+   "work": 8589934592,
+   "seconds": null
+  },
+  "fix_rep": {
+   "g": 0,
+   "p_guess": 1.0,
+   "predicted_log2": 25.43665073962932,
+   "found": true,
+   "guesses": 1,
+   "work": 37896396,
+   "seconds": 4.012871177000079
+  },
+  "fix_dedup": {
+   "g": 0,
+   "p_guess": 1.0,
+   "predicted_log2": 32.0,
+   "skipped": "reduced n > 44"
+  }
+ },
+ {
+  "n": 64,
+  "frac": 0.3,
+  "w": 19,
+  "seed": 13590,
+  "instance": "common.planted(n, n, w, seed)",
+  "rep": {
+   "result": "YES",
+   "iters": 13,
+   "work": 189438477,
+   "seconds": 16.934938199999806,
+   "peak_kb": 641784,
+   "ks": [
+    16,
+    3
+   ]
+  },
+  "wmitm": {
+   "result": null,
+   "work": 7665111526,
+   "seconds": null
+  },
+  "fix_rep": {
+   "g": 0,
+   "p_guess": 1.0,
+   "predicted_log2": 25.61321758396775,
+   "found": true,
+   "guesses": 11,
+   "work": 466262261,
+   "seconds": 41.01357254499999
+  },
+  "fix_dedup": {
+   "g": 0,
+   "p_guess": 1.0,
+   "predicted_log2": 32.0,
+   "skipped": "reduced n > 44"
+  }
+ },
+ {
+  "n": 64,
+  "frac": 0.3,
+  "w": 19,
+  "seed": 13591,
+  "instance": "common.planted(n, n, w, seed)",
+  "rep": {
+   "result": "YES",
+   "iters": 8,
+   "work": 116720111,
+   "seconds": 9.90879535299996,
+   "peak_kb": 642340,
+   "ks": [
+    16,
+    3
+   ]
+  },
+  "wmitm": {
+   "result": null,
+   "work": 7665111526,
+   "seconds": null
+  },
+  "fix_rep": {
+   "g": 0,
+   "p_guess": 1.0,
+   "predicted_log2": 25.61321758396775,
+   "found": true,
+   "guesses": 1,
+   "work": 29177838,
+   "seconds": 2.7258164040001702
+  },
+  "fix_dedup": {
+   "g": 0,
+   "p_guess": 1.0,
+   "predicted_log2": 32.0,
+   "skipped": "reduced n > 44"
+  }
+ },
+ {
+  "n": 64,
+  "frac": 0.3,
+  "w": 19,
+  "seed": 13592,
+  "instance": "common.planted(n, n, w, seed)",
+  "rep": {
+   "result": "YES",
+   "iters": 15,
+   "work": 218802482,
+   "seconds": 18.40917556599993,
+   "peak_kb": 645160,
+   "ks": [
+    16,
+    3
+   ]
+  },
+  "wmitm": {
+   "result": null,
+   "work": 7665111526,
+   "seconds": null
+  },
+  "fix_rep": {
+   "g": 0,
+   "p_guess": 1.0,
+   "predicted_log2": 25.61321758396775,
+   "found": true,
+   "guesses": 1,
+   "work": 29165118,
+   "seconds": 2.8751960619999863
+  },
+  "fix_dedup": {
+   "g": 0,
+   "p_guess": 1.0,
+   "predicted_log2": 32.0,
+   "skipped": "reduced n > 44"
+  }
+ },
+ {
+  "n": 64,
+  "frac": 0.2,
+  "w": 13,
+  "seed": 13530,
+  "instance": "common.planted(n, n, w, seed)",
+  "rep": {
+   "result": "YES",
+   "iters": 32,
+   "work": 79121249,
+   "seconds": 7.421230746999981,
+   "peak_kb": 302988,
+   "ks": [
+    10,
+    1
+   ]
+  },
+  "wmitm": {
+   "result": null,
+   "work": 1619570266,
+   "seconds": null
+  },
+  "fix_rep": {
+   "g": 0,
+   "p_guess": 1.0,
+   "predicted_log2": 26.90155628579285,
+   "found": true,
+   "guesses": 1,
+   "work": 2481506,
+   "seconds": 0.22415148700019927
+  },
+  "fix_dedup": {
+   "g": 20,
+   "p_guess": 0.003951898027836913,
+   "predicted_log2": 29.98323856360792,
+   "found": true,
+   "guesses": 17,
+   "work": 75546688,
+   "seconds": 70.0384266430001
+  }
+ },
+ {
+  "n": 64,
+  "frac": 0.2,
+  "w": 13,
+  "seed": 13531,
+  "instance": "common.planted(n, n, w, seed)",
+  "rep": {
+   "result": "YES",
+   "iters": 11,
+   "work": 27173451,
+   "seconds": 2.7298637840001447,
+   "peak_kb": 771176,
+   "ks": [
+    10,
+    1
+   ]
+  },
+  "wmitm": {
+   "result": null,
+   "work": 1619570266,
+   "seconds": null
+  },
+  "fix_rep": {
+   "g": 0,
+   "p_guess": 1.0,
+   "predicted_log2": 26.90155628579285,
+   "found": true,
+   "guesses": 1,
+   "work": 2483481,
+   "seconds": 0.3317598319999888
+  },
+  "fix_dedup": {
+   "g": 20,
+   "p_guess": 0.003951898027836913,
+   "predicted_log2": 29.98323856360792,
+   "found": false,
+   "guesses": 79,
+   "work": 349402342,
+   "seconds": 302.15664301100014
+  }
+ },
+ {
+  "n": 64,
+  "frac": 0.2,
+  "w": 13,
+  "seed": 13532,
+  "instance": "common.planted(n, n, w, seed)",
+  "rep": {
+   "result": "YES",
+   "iters": 24,
+   "work": 59284441,
+   "seconds": 5.960363418999805,
+   "peak_kb": 771176,
+   "ks": [
+    10,
+    1
+   ]
+  },
+  "wmitm": {
+   "result": null,
+   "work": 1619570266,
+   "seconds": null
+  },
+  "fix_rep": {
+   "g": 0,
+   "p_guess": 1.0,
+   "predicted_log2": 26.90155628579285,
+   "found": true,
+   "guesses": 5,
+   "work": 32139700,
+   "seconds": 3.0485143989999415
+  },
+  "fix_dedup": {
+   "g": 20,
+   "p_guess": 0.003951898027836913,
+   "predicted_log2": 29.98323856360792,
+   "found": true,
+   "guesses": 58,
+   "work": 250932164,
+   "seconds": 234.22596255199983
+  }
+ },
+ {
+  "n": 64,
+  "frac": 0.1,
+  "w": 6,
+  "seed": 13460,
+  "instance": "common.planted(n, n, w, seed)",
+  "rep": {
+   "result": "YES",
+   "iters": 10,
+   "work": 82953,
+   "seconds": 0.03867954899988035,
+   "peak_kb": 30520,
+   "ks": [
+    4,
+    0
+   ]
+  },
+  "wmitm": {
+   "result": "yes",
+   "work": 2298034,
+   "seconds": 1.5800739080000312
+  },
+  "fix_rep": {
+   "g": 0,
+   "p_guess": 1.0,
+   "predicted_log2": 19.433373894367165,
+   "found": true,
+   "guesses": 2,
+   "work": 33133,
+   "seconds": 0.020731645000068966
+  },
+  "fix_dedup": {
+   "g": 44,
+   "p_guess": 0.0005169766819508235,
+   "predicted_log2": 20.91761316978792,
+   "found": true,
+   "guesses": 160,
+   "work": 210979,
+   "seconds": 0.1528594350002095
+  }
+ },
+ {
+  "n": 64,
+  "frac": 0.1,
+  "w": 6,
+  "seed": 13461,
+  "instance": "common.planted(n, n, w, seed)",
+  "rep": {
+   "result": "YES",
+   "iters": 7,
+   "work": 57780,
+   "seconds": 0.022320839999792952,
+   "peak_kb": 333384,
+   "ks": [
+    4,
+    0
+   ]
+  },
+  "wmitm": {
+   "result": "yes",
+   "work": 2298034,
+   "seconds": 1.6417579680000927
+  },
+  "fix_rep": {
+   "g": 0,
+   "p_guess": 1.0,
+   "predicted_log2": 19.433373894367165,
+   "found": true,
+   "guesses": 1,
+   "work": 16647,
+   "seconds": 0.008866054000009171
+  },
+  "fix_dedup": {
+   "g": 44,
+   "p_guess": 0.0005169766819508235,
+   "predicted_log2": 20.91761316978792,
+   "found": true,
+   "guesses": 3217,
+   "work": 3771348,
+   "seconds": 1.1633318320000399
+  }
+ },
+ {
+  "n": 64,
+  "frac": 0.1,
+  "w": 6,
+  "seed": 13462,
+  "instance": "common.planted(n, n, w, seed)",
+  "rep": {
+   "result": "YES",
+   "iters": 5,
+   "work": 41074,
+   "seconds": 0.01778895100005684,
+   "peak_kb": 333384,
+   "ks": [
+    4,
+    0
+   ]
+  },
+  "wmitm": {
+   "result": "yes",
+   "work": 2298034,
+   "seconds": 1.715846185999908
+  },
+  "fix_rep": {
+   "g": 0,
+   "p_guess": 1.0,
+   "predicted_log2": 19.433373894367165,
+   "found": true,
+   "guesses": 2,
+   "work": 49750,
+   "seconds": 0.018172589000187145
+  },
+  "fix_dedup": {
+   "g": 44,
+   "p_guess": 0.0005169766819508235,
+   "predicted_log2": 20.91761316978792,
+   "found": true,
+   "guesses": 1574,
+   "work": 1885156,
+   "seconds": 0.5258830119996674
+  }
+ },
+ {
+  "n": 64,
+  "frac": 0.05,
+  "w": 3,
+  "seed": 13430,
+  "instance": "common.planted(n, n, w, seed)",
+  "rep": {
+   "result": "YES",
+   "iters": 5,
+   "work": 5949,
+   "seconds": 0.008465543000056641,
+   "peak_kb": 333384,
+   "ks": [
+    1,
+    0
+   ]
+  },
+  "wmitm": {
+   "result": "yes",
+   "work": 10978,
+   "seconds": 0.0034624670001903723
+  },
+  "fix_rep": {
+   "g": 0,
+   "p_guess": 1.0,
+   "predicted_log2": 15.24098078069397,
+   "found": true,
+   "guesses": 1,
+   "work": 1204,
+   "seconds": 0.002952860999812401
+  },
+  "fix_dedup": {
+   "g": 48,
+   "p_guess": 0.013440860215053764,
+   "predicted_log2": 14.21723071622067,
+   "found": true,
+   "guesses": 7,
+   "work": 2042,
+   "seconds": 0.0006688879998364428
+  }
+ },
+ {
+  "n": 64,
+  "frac": 0.05,
+  "w": 3,
+  "seed": 13431,
+  "instance": "common.planted(n, n, w, seed)",
+  "rep": {
+   "result": "YES",
+   "iters": 1,
+   "work": 1211,
+   "seconds": 0.00838239299991983,
+   "peak_kb": 333384,
+   "ks": [
+    1,
+    0
+   ]
+  },
+  "wmitm": {
+   "result": "yes",
+   "work": 10978,
+   "seconds": 0.003933235999738827
+  },
+  "fix_rep": {
+   "g": 0,
+   "p_guess": 1.0,
+   "predicted_log2": 15.24098078069397,
+   "found": true,
+   "guesses": 3,
+   "work": 10807,
+   "seconds": 0.02470656700006657
+  },
+  "fix_dedup": {
+   "g": 48,
+   "p_guess": 0.013440860215053764,
+   "predicted_log2": 14.21723071622067,
+   "found": true,
+   "guesses": 152,
+   "work": 39794,
+   "seconds": 0.018170459999964805
+  }
+ },
+ {
+  "n": 64,
+  "frac": 0.05,
+  "w": 3,
+  "seed": 13432,
+  "instance": "common.planted(n, n, w, seed)",
+  "rep": {
+   "result": "YES",
+   "iters": 4,
+   "work": 4814,
+   "seconds": 0.011312372999782383,
+   "peak_kb": 333384,
+   "ks": [
+    1,
+    0
+   ]
+  },
+  "wmitm": {
+   "result": "yes",
+   "work": 10978,
+   "seconds": 0.00590463299977273
+  },
+  "fix_rep": {
+   "g": 0,
+   "p_guess": 1.0,
+   "predicted_log2": 15.24098078069397,
+   "found": true,
+   "guesses": 1,
+   "work": 1156,
+   "seconds": 0.004732497000077274
+  },
+  "fix_dedup": {
+   "g": 48,
+   "p_guess": 0.013440860215053764,
+   "predicted_log2": 14.21723071622067,
+   "found": true,
+   "guesses": 337,
+   "work": 14594,
+   "seconds": 0.01674362799985829
+  }
  }
 ]

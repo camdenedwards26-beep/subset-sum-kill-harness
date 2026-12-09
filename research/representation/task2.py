@@ -50,6 +50,14 @@ def wmitm(a, t, w, limit=1 << 23):
             keep = c < w
             s = np.concatenate([s, s[keep] + np.int64(v)]); c = np.concatenate([c, c[keep] + 1])
         return s, c
+    if sum(a) >= (1 << 62):                     # exact big-integer path
+        def plist(vals):
+            out = [(0, 0)]
+            for v in vals:
+                out += [(x + v, c + 1) for x, c in out if c < w]
+            return out
+        right = set(plist(a[h:]))
+        return ('yes' if any((t - x, w - c) in right for x, c in plist(a[:h])) else 'no'), work
     s1, c1 = lists(a[:h]); s2, c2 = lists(a[h:])
     key2 = s2 * 64 + c2; o = np.sort(key2)
     need = (np.int64(t) - s1) * 64 + (w - c1)
@@ -96,12 +104,16 @@ def run_fix(a, t, w, g, solver, seed, cap_s):
 
 
 def main():
-    rows = []
+    import os
+    rows = common.load_json('task2_weight.json') if os.path.exists(os.path.join(common.RESULTS, 'task2_weight.json')) else []
+    done = {r['seed'] for r in rows}
     for n in (48, 64):
         for f in FRACS:
             w = max(2, round(f * n))
             for s in range(INST):
                 seed = 7000 + 100 * n + 10 * w + s
+                if seed in done:
+                    continue
                 a, t, sol = common.planted(n, n, w, seed)
                 row = dict(n=n, frac=f, w=w, seed=seed, instance='common.planted(n, n, w, seed)')
                 e = rep_config(n, w)
