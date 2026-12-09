@@ -66,7 +66,7 @@ def chart(out):
     y = range(len(fams))
     ax.barh(y, [v[1] for v in vals], color=SERIES[0], height=0.55)
     for i, v in enumerate(vals):
-        ax.text(v[1] + 0.3, i, '2^%.1f' % v[1], va='center', color=TEXT2, fontsize=9)
+        ax.text(max(v[1], 20) + 0.4, i, '2^%.1f' % v[1], va='center', color=TEXT2, fontsize=9)
     ax.axvline(20, color=SERIES[1], lw=2, ls='--')
     ax.text(20.2, len(fams) - 0.6, 'plain MITM: 2^20 per half', color=SERIES[1], fontsize=9)
     ax.set_yticks(list(y)); ax.set_yticklabels(fams); ax.invert_yaxis()

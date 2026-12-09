@@ -8,5 +8,65 @@
   "rate": 0.055,
   "rate_lo95": 0.031146858789654452,
   "control": false
+ },
+ {
+  "seed": 106011,
+  "first_hits": 0,
+  "first_runs": 30,
+  "more_hits": 13,
+  "more_runs": 200,
+  "rate": 0.065,
+  "rate_lo95": 0.03887271590942315,
+  "control": false
+ },
+ {
+  "seed": 106013,
+  "first_hits": 0,
+  "first_runs": 30,
+  "more_hits": 7,
+  "more_runs": 200,
+  "rate": 0.035,
+  "rate_lo95": 0.01653963501789518,
+  "control": false
+ },
+ {
+  "seed": 106016,
+  "first_hits": 0,
+  "first_runs": 30,
+  "more_hits": 12,
+  "more_runs": 200,
+  "rate": 0.06,
+  "rate_lo95": 0.034982132125532195,
+  "control": false
+ },
+ {
+  "seed": 106018,
+  "first_hits": 0,
+  "first_runs": 30,
+  "more_hits": 17,
+  "more_runs": 200,
+  "rate": 0.085,
+  "rate_lo95": 0.054883277851866356,
+  "control": false
+ },
+ {
+  "seed": 106001,
+  "first_hits": 7,
+  "first_runs": 30,
+  "more_hits": 30,
+  "more_runs": 200,
+  "rate": 0.15,
+  "rate_lo95": 0.11008144330045005,
+  "control": true
+ },
+ {
+  "seed": 106015,
+  "first_hits": 5,
+  "first_runs": 30,
+  "more_hits": 12,
+  "more_runs": 200,
+  "rate": 0.06,
+  "rate_lo95": 0.034982132125532195,
+  "control": true
  }
 ]

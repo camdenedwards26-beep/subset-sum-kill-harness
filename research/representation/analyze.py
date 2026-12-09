@@ -57,6 +57,8 @@ def task1(summary):
 
 def task2(summary):
     rows = load_json('task2_weight.json'); plt = setup()
+    forced = load_json('task2_forced_guess.json') if os.path.exists(os.path.join(RESULTS, 'task2_forced_guess.json')) else []
+    fidx = {(r['n'], r['seed']): r for r in forced}
     fig, axes = plt.subplots(1, 2, figsize=(10, 4.2), sharey=True)
     agg = []
     for ax, n in zip(axes, (48, 64)):
@@ -67,8 +69,8 @@ def task2(summary):
             return float(np.median(v)) if v else None
         series = [('representation search (measured work)', lambda r: r['rep']['work'] if r['rep']['result'] == 'YES' else None),
                   ('weight-aware MITM (exact list count)', lambda r: r['wmitm']['work']),
-                  ('fix 1: exclusion guess + representations', lambda r: r['fix_rep'].get('work') if r['fix_rep'].get('found') else None),
-                  ('fix 2: exclusion guess + dedup_mitm', lambda r: r['fix_dedup'].get('work') if r['fix_dedup'].get('found') else None)]
+                  ('fix 1: delete g=n/4 guessed numbers + representations', lambda r: fidx[(r['n'], r['seed'])]['work'] if (r['n'], r['seed']) in fidx and fidx[(r['n'], r['seed'])]['found'] else None),
+                  ('fix 2: delete cost-optimal g + dedup_mitm', lambda r: r['fix_dedup'].get('work') if r['fix_dedup'].get('found') else None)]
         for k, (lab, key) in enumerate(series):
             ys = [med(f, key) for f in fr]
             pts = [(f, y) for f, y in zip(fr, ys) if y]
@@ -79,7 +81,8 @@ def task2(summary):
         ax.plot(xs, [H(x / 2) - x for x in xs], color=TEXT2, ls='--', lw=1.2, label='formula H(w/2) - w')
         ax.plot(xs, [H(x) / 2 for x in xs], color=TEXT2, ls=':', lw=1.2, label='formula H(w)/2')
         ax.set_title(f'n = {n}', loc='left'); ax.set_xlabel('solution weight w / n')
-    axes[0].set_ylabel('log2(work) / n'); axes[1].legend(fontsize=7.5, loc='upper left')
+    axes[0].set_ylabel('log2(work) / n')
+    h, l = axes[0].get_legend_handles_labels(); fig.legend(h, l, fontsize=8, loc='lower center', ncol=3, bbox_to_anchor=(0.5, -0.17))
     fig.suptitle('Task 2: representation advantage vs solution weight (medians of 3 instances)', x=0.01, ha='left')
     fig.savefig(f'{CHARTS}/task2_weight.png'); plt.close(fig)
     summary['task2'] = agg

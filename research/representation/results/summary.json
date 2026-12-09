@@ -52,21 +52,21 @@
     },
     {
      "n": 80,
-     "runs": 1,
-     "success": 1,
-     "median_s": 1201.647761653,
-     "mean_s": 1201.647761653,
-     "peak_mb": 7673.22265625,
-     "median_iters": 21.0,
-     "time_per_iter": 57.221321983476194,
-     "time_per_success": 1201.647761653,
-     "success_per_iter": 0.047619047619047616
+     "runs": 2,
+     "success": 2,
+     "median_s": 1161.053320284,
+     "mean_s": 1161.053320284,
+     "peak_mb": 7673.8359375,
+     "median_iters": 20.5,
+     "time_per_iter": 56.63674733092682,
+     "time_per_success": 1161.053320284,
+     "success_per_iter": 0.04878048780487805
     }
    ],
-   "time_exponent": 0.3368811170652461,
-   "time_exponent_n56plus": 0.3562913249537471,
-   "per_iteration_exponent": 0.3378619789825916,
-   "memory_exponent": 0.2847333353941842
+   "time_exponent": 0.3356416212283749,
+   "time_exponent_n56plus": 0.3544320811984402,
+   "per_iteration_exponent": 0.3374916185997372,
+   "memory_exponent": 0.2847362179589868
   },
   "hgj3": {
    "table": [
@@ -164,20 +164,20 @@
     },
     {
      "n": 72,
-     "runs": 3,
-     "success": 3,
+     "runs": 5,
+     "success": 5,
      "median_s": 658.9510894790001,
-     "mean_s": 590.2408234399999,
+     "mean_s": 685.0138149654,
      "peak_mb": 2454.47265625,
      "median_iters": 31.0,
-     "time_per_iter": 21.080029408571427,
-     "time_per_success": 590.2408234399999,
-     "success_per_iter": 0.03571428571428571
+     "time_per_iter": 20.884567529432925,
+     "time_per_success": 685.0138149654,
+     "success_per_iter": 0.03048780487804878
     }
    ],
-   "time_exponent": 0.311836542210693,
-   "time_exponent_n56plus": 0.3388508670433146,
-   "per_iteration_exponent": 0.27105731943698186,
+   "time_exponent": 0.3198926438472,
+   "time_exponent_n56plus": 0.3522777031041597,
+   "per_iteration_exponent": 0.270553334035747,
    "memory_exponent": 0.2333178057349882
   }
  },
@@ -254,57 +254,43 @@
   },
   {
    "n": 48,
-   "frac": 0.5,
-   "series": "fix 1: exclusion guess + representations",
-   "median_work": 12200639.0,
-   "log2_over_n": 0.4904261119610409
-  },
-  {
-   "n": 48,
-   "frac": 0.3,
-   "series": "fix 1: exclusion guess + representations",
-   "median_work": 1360891.0,
-   "log2_over_n": 0.4245025018485973
-  },
-  {
-   "n": 48,
    "frac": 0.2,
-   "series": "fix 1: exclusion guess + representations",
-   "median_work": 1112486.0,
-   "log2_over_n": 0.41844491145886537
+   "series": "fix 1: delete g=n/4 guessed numbers + representations",
+   "median_work": 3623288.0,
+   "log2_over_n": 0.45393475111384046
   },
   {
    "n": 48,
    "frac": 0.1,
-   "series": "fix 1: exclusion guess + representations",
-   "median_work": 15404.0,
-   "log2_over_n": 0.28981286266243717
+   "series": "fix 1: delete g=n/4 guessed numbers + representations",
+   "median_work": 14759.0,
+   "log2_over_n": 0.2885272365431262
   },
   {
    "n": 48,
    "frac": 0.05,
-   "series": "fix 1: exclusion guess + representations",
-   "median_work": 275.0,
-   "log2_over_n": 0.16881849600858378
+   "series": "fix 1: delete g=n/4 guessed numbers + representations",
+   "median_work": 2593.0,
+   "log2_over_n": 0.23625846855944363
   },
   {
    "n": 48,
    "frac": 0.2,
-   "series": "fix 2: exclusion guess + dedup_mitm",
+   "series": "fix 2: delete cost-optimal g + dedup_mitm",
    "median_work": 5708853.0,
    "log2_over_n": 0.46759936423932214
   },
   {
    "n": 48,
    "frac": 0.1,
-   "series": "fix 2: exclusion guess + dedup_mitm",
+   "series": "fix 2: delete cost-optimal g + dedup_mitm",
    "median_work": 82411.0,
    "log2_over_n": 0.34021977701851186
   },
   {
    "n": 48,
    "frac": 0.05,
-   "series": "fix 2: exclusion guess + dedup_mitm",
+   "series": "fix 2: delete cost-optimal g + dedup_mitm",
    "median_work": 93.0,
    "log2_over_n": 0.13623247523141732
   },
@@ -380,57 +366,43 @@
   },
   {
    "n": 64,
-   "frac": 0.5,
-   "series": "fix 1: exclusion guess + representations",
-   "median_work": 37912764.0,
-   "log2_over_n": 0.39337781723581816
-  },
-  {
-   "n": 64,
-   "frac": 0.3,
-   "series": "fix 1: exclusion guess + representations",
-   "median_work": 29177838.0,
-   "log2_over_n": 0.3874745258058081
-  },
-  {
-   "n": 64,
    "frac": 0.2,
-   "series": "fix 1: exclusion guess + representations",
-   "median_work": 2483481.0,
-   "log2_over_n": 0.33193644185513166
+   "series": "fix 1: delete g=n/4 guessed numbers + representations",
+   "median_work": 56223040.0,
+   "log2_over_n": 0.40226028323560464
   },
   {
    "n": 64,
    "frac": 0.1,
-   "series": "fix 1: exclusion guess + representations",
-   "median_work": 33133.0,
-   "log2_over_n": 0.2346247065079411
+   "series": "fix 1: delete g=n/4 guessed numbers + representations",
+   "median_work": 118670.0,
+   "log2_over_n": 0.2633843084293713
   },
   {
    "n": 64,
    "frac": 0.05,
-   "series": "fix 1: exclusion guess + representations",
-   "median_work": 1204.0,
-   "log2_over_n": 0.15990030744937034
+   "series": "fix 1: delete g=n/4 guessed numbers + representations",
+   "median_work": 10504.0,
+   "log2_over_n": 0.20872892501395135
   },
   {
    "n": 64,
    "frac": 0.2,
-   "series": "fix 2: exclusion guess + dedup_mitm",
+   "series": "fix 2: delete cost-optimal g + dedup_mitm",
    "median_work": 163239426.0,
    "log2_over_n": 0.4262877234665193
   },
   {
    "n": 64,
    "frac": 0.1,
-   "series": "fix 2: exclusion guess + dedup_mitm",
+   "series": "fix 2: delete cost-optimal g + dedup_mitm",
    "median_work": 1885156.0,
    "log2_over_n": 0.3257226950520241
   },
   {
    "n": 64,
    "frac": 0.05,
-   "series": "fix 2: exclusion guess + dedup_mitm",
+   "series": "fix 2: delete cost-optimal g + dedup_mitm",
    "median_work": 14594.0,
    "log2_over_n": 0.2161419959128439
   }
