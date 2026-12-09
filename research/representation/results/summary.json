@@ -1,0 +1,264 @@
+{
+ "task1": {
+  "hgj2": {
+   "table": [
+    {
+     "n": 48,
+     "runs": 5,
+     "success": 5,
+     "median_s": 0.3063410360000489,
+     "mean_s": 0.7458138189999772,
+     "peak_mb": 14.2890625,
+     "median_iters": 8.0,
+     "time_per_iter": 0.038844469739582145,
+     "time_per_success": 0.7458138189999772,
+     "success_per_iter": 0.052083333333333336
+    },
+    {
+     "n": 56,
+     "runs": 5,
+     "success": 5,
+     "median_s": 2.6333870729999944,
+     "mean_s": 2.61999860220003,
+     "peak_mb": 64.5390625,
+     "median_iters": 15.0,
+     "time_per_iter": 0.1819443473750021,
+     "time_per_success": 2.61999860220003,
+     "success_per_iter": 0.06944444444444445
+    },
+    {
+     "n": 64,
+     "runs": 5,
+     "success": 5,
+     "median_s": 9.886895702999936,
+     "mean_s": 33.188798542399944,
+     "peak_mb": 189.96875,
+     "median_iters": 8.0,
+     "time_per_iter": 1.2383880053134309,
+     "time_per_success": 33.188798542399944,
+     "success_per_iter": 0.03731343283582089
+    }
+   ],
+   "time_exponent": 0.3422335665545479,
+   "time_exponent_n56plus": null,
+   "per_iteration_exponent": 0.31216314844600923,
+   "memory_exponent": 0.23329868398112036
+  },
+  "hgj3": {
+   "table": [
+    {
+     "n": 48,
+     "runs": 5,
+     "success": 5,
+     "median_s": 0.48806454499981555,
+     "mean_s": 0.5824141635999694,
+     "peak_mb": 41.15234375,
+     "median_iters": 4.0,
+     "time_per_iter": 0.1120027237692249,
+     "time_per_success": 0.5824141635999694,
+     "success_per_iter": 0.19230769230769232
+    },
+    {
+     "n": 56,
+     "runs": 5,
+     "success": 5,
+     "median_s": 5.370304215000033,
+     "mean_s": 7.669715621200021,
+     "peak_mb": 288.23828125,
+     "median_iters": 4.0,
+     "time_per_iter": 1.3223647622758656,
+     "time_per_success": 7.669715621200021,
+     "success_per_iter": 0.1724137931034483
+    },
+    {
+     "n": 64,
+     "runs": 5,
+     "success": 5,
+     "median_s": 21.003520752999975,
+     "mean_s": 24.60966944920001,
+     "peak_mb": 1379.7578125,
+     "median_iters": 3.0,
+     "time_per_iter": 6.8360192914444475,
+     "time_per_success": 24.60966944920001,
+     "success_per_iter": 0.2777777777777778
+    }
+   ],
+   "time_exponent": 0.3375647518279742,
+   "time_exponent_n56plus": null,
+   "per_iteration_exponent": 0.37072192162164785,
+   "memory_exponent": 0.3167060403359337
+  },
+  "bcj3": {
+   "table": [
+    {
+     "n": 48,
+     "runs": 5,
+     "success": 5,
+     "median_s": 2.0907346409999263,
+     "mean_s": 2.6460973562000163,
+     "peak_mb": 44.81640625,
+     "median_iters": 11.0,
+     "time_per_iter": 0.1974699519552251,
+     "time_per_success": 2.6460973562000163,
+     "success_per_iter": 0.07462686567164178
+    },
+    {
+     "n": 56,
+     "runs": 5,
+     "success": 5,
+     "median_s": 13.309892196999954,
+     "mean_s": 13.770853026399982,
+     "peak_mb": 165.1640625,
+     "median_iters": 11.0,
+     "time_per_iter": 1.1871425022758606,
+     "time_per_success": 13.770853026399982,
+     "success_per_iter": 0.08620689655172414
+    },
+    {
+     "n": 64,
+     "runs": 4,
+     "success": 4,
+     "median_s": 31.57605823450001,
+     "mean_s": 41.34009273950005,
+     "peak_mb": 418.02734375,
+     "median_iters": 9.5,
+     "time_per_iter": 3.307207419160004,
+     "time_per_success": 41.34009273950005,
+     "success_per_iter": 0.08
+    }
+   ],
+   "time_exponent": 0.2478502235831123,
+   "time_exponent_n56plus": null,
+   "per_iteration_exponent": 0.25411928019534263,
+   "memory_exponent": 0.20134365266872856
+  }
+ },
+ "task2": [
+  {
+   "n": 48,
+   "frac": 0.5,
+   "series": "representation search (measured work)",
+   "median_work": 6981606.0,
+   "log2_over_n": 0.4736484898218844
+  },
+  {
+   "n": 48,
+   "frac": 0.3,
+   "series": "representation search (measured work)",
+   "median_work": 1940229.0,
+   "log2_over_n": 0.4351624064415356
+  },
+  {
+   "n": 48,
+   "frac": 0.2,
+   "series": "representation search (measured work)",
+   "median_work": 768742.0,
+   "log2_over_n": 0.4073362492976276
+  },
+  {
+   "n": 48,
+   "frac": 0.1,
+   "series": "representation search (measured work)",
+   "median_work": 31163.0,
+   "log2_over_n": 0.31099055218782073
+  },
+  {
+   "n": 48,
+   "frac": 0.05,
+   "series": "representation search (measured work)",
+   "median_work": 1902.0,
+   "log2_over_n": 0.2269437818929284
+  },
+  {
+   "n": 48,
+   "frac": 0.5,
+   "series": "weight-aware MITM (exact list count)",
+   "median_work": 33554432.0,
+   "log2_over_n": 0.5208333333333334
+  },
+  {
+   "n": 48,
+   "frac": 0.3,
+   "series": "weight-aware MITM (exact list count)",
+   "median_work": 28396172.0,
+   "log2_over_n": 0.5158165233708142
+  },
+  {
+   "n": 48,
+   "frac": 0.2,
+   "series": "weight-aware MITM (exact list count)",
+   "median_work": 9080772.0,
+   "log2_over_n": 0.4815496567183775
+  },
+  {
+   "n": 48,
+   "frac": 0.1,
+   "series": "weight-aware MITM (exact list count)",
+   "median_work": 110910.0,
+   "log2_over_n": 0.349146456745745
+  },
+  {
+   "n": 48,
+   "frac": 0.05,
+   "series": "weight-aware MITM (exact list count)",
+   "median_work": 602.0,
+   "log2_over_n": 0.19236707659916044
+  },
+  {
+   "n": 48,
+   "frac": 0.5,
+   "series": "fix 1: exclusion guess + representations",
+   "median_work": 12200639.0,
+   "log2_over_n": 0.4904261119610409
+  },
+  {
+   "n": 48,
+   "frac": 0.3,
+   "series": "fix 1: exclusion guess + representations",
+   "median_work": 1360891.0,
+   "log2_over_n": 0.4245025018485973
+  },
+  {
+   "n": 48,
+   "frac": 0.2,
+   "series": "fix 1: exclusion guess + representations",
+   "median_work": 1112486.0,
+   "log2_over_n": 0.41844491145886537
+  },
+  {
+   "n": 48,
+   "frac": 0.1,
+   "series": "fix 1: exclusion guess + representations",
+   "median_work": 15404.0,
+   "log2_over_n": 0.28981286266243717
+  },
+  {
+   "n": 48,
+   "frac": 0.05,
+   "series": "fix 1: exclusion guess + representations",
+   "median_work": 275.0,
+   "log2_over_n": 0.16881849600858378
+  },
+  {
+   "n": 48,
+   "frac": 0.2,
+   "series": "fix 2: exclusion guess + dedup_mitm",
+   "median_work": 5708853.0,
+   "log2_over_n": 0.46759936423932214
+  },
+  {
+   "n": 48,
+   "frac": 0.1,
+   "series": "fix 2: exclusion guess + dedup_mitm",
+   "median_work": 82411.0,
+   "log2_over_n": 0.34021977701851186
+  },
+  {
+   "n": 48,
+   "frac": 0.05,
+   "series": "fix 2: exclusion guess + dedup_mitm",
+   "median_work": 93.0,
+   "log2_over_n": 0.13623247523141732
+  }
+ ]
+}
